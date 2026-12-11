@@ -47,24 +47,20 @@ const _U = [
 
 const PLe = [
   {
-    name: "Incredible India",
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg8BspNBeww95AXVVW_c7SZncZzLEBdihWNA&s",
-  },
-  {
-    name: "Uttarakhand Tourism",
-    logo: "https://i.pinimg.com/736x/37/1a/b7/371ab782282a30b3d71f2a82c633feb1.jpg",
-  },
-  {
     name: "Run 2 Live",
     logo: "/partner_run2live.webp",
   },
   {
-    name: "TripAdvisor",
-    logo: "https://1000logos.net/wp-content/uploads/2019/08/Tripadvisor-Logo.png",
+    name: "Uttarakhand Tourism",
+    logo: "/partner_uttarakhand_tourism.png",
   },
   {
-    name: "Paytm Travel",
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQafsJ79iTX_fTI5WBqZXj5Me5ORd4d22PxfA&s",
+    name: "Bikes Station Haldwani",
+    logo: "/partner_bikes_station.png",
+  },
+  {
+    name: "Bhartiya Shaheed Sainik Vidyalaya, Nainital",
+    logo: "/partner_bssv_nainital.png",
   },
 ];
 
@@ -217,7 +213,7 @@ function StatsHighlight() {
             Our Trusted Partners
           </motion.h3>
 
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6 items-center justify-center max-w-5xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center justify-center max-w-5xl mx-auto">
             {PLe.map((t, idx) => (
               <motion.div
                 key={t.name}
@@ -231,14 +227,14 @@ function StatsHighlight() {
                   boxShadow: "0 10px 25px rgba(43, 36, 29, 0.12)",
                   borderColor: "rgba(181, 118, 63, 0.25)",
                 }}
-                className="bg-white rounded-2xl border border-[#2b241d]/12 p-6 flex items-center justify-center transition-all duration-300 aspect-[16/9]"
+                className="bg-white rounded-2xl border border-[#2b241d]/12 p-5 sm:p-6 flex items-center justify-center transition-all duration-300 aspect-[16/9]"
               >
                 <img
                   src={t.logo}
                   alt={t.name}
                   loading="lazy"
                   decoding="async"
-                  className="max-h-16 w-auto object-contain transition-all duration-300"
+                  className="max-h-20 w-auto object-contain transition-all duration-300"
                 />
               </motion.div>
             ))}
