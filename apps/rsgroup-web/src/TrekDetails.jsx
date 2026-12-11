@@ -534,8 +534,8 @@ const PANCHACHULI_ATTRIBUTES = [
   { label: "Trek Distance", value: "~14 km total (round trip)" },
   { label: "Altitude", value: "~4,260 m (14,000 ft)" },
   { label: "Difficulty Level", value: "Easy to Moderate" },
-  { label: "Season", value: "Summer & Post-Monsoon" },
-  { label: "Best Time to Visit", value: "May to June (Summer) & September to October (Post-Monsoon)" },
+  { label: "Season", value: "Summer & Autumn" },
+  { label: "Best Time to Visit", value: "May to June (Summer) & September to October (Autumn)" },
   { label: "Special Highlight", value: "Panchachuli Glacier & Five Peaks of Pandavas" },
 ];
 
@@ -663,8 +663,8 @@ const RUDRANATH_ATTRIBUTES = [
   { label: "Base Village", value: "Sagar Village (near Gopeshwar)" },
   { label: "Region", value: "Chamoli District, Garhwal Himalayas" },
   { label: "Pickup & Drop", value: "Rishikesh" },
-  { label: "Season", value: "Summer & Post-Monsoon" },
-  { label: "Best Time to Visit", value: "May to June (Summer) & September to October (Post-Monsoon)" },
+  { label: "Season", value: "Summer & Autumn" },
+  { label: "Best Time to Visit", value: "May to June (Summer) & September to October (Autumn)" },
 ];
 
 const RUDRANATH_FAQS = [
@@ -1711,9 +1711,9 @@ function TrekDetails() {
                 <h2 className="text-3xl font-display font-semibold mb-4 text-[#2b241d]">
                   {isNiti
                     ? `Why to do Summer & Winter Trek – ${c.title}?`
-                    : isAdiKailash
+                    : isAdiKailash || isPanchachuli
                     ? `Why to do Summer & Autumn Trek – ${c.title}?`
-                    : isPanchachuli || isRudranath || isPanchKedar
+                    : isRudranath || isPanchKedar
                     ? `Why to do Summer & Monsoon Trek – ${c.title}?`
                     : isValleyOfFlowers
                     ? `Why to do Monsoon Trek – ${c.title}?`

@@ -189,16 +189,16 @@ export const PANCHACHULI_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Summer & Monsoon Trek",
+    name: "Summer & Autumn Trek",
     slug: "summer",
     sort_order: 2,
     status: true,
-    image: "category_valley_of_flowers.jpg",
-    short_description: "Explore lush green meadows, border valleys & alpine passes in summer and post-monsoon.",
+    image: "category_summer_monsoon.webp",
+    short_description: "Explore lush green meadows, border valleys & alpine passes in summer and autumn.",
     icon: "Sun",
   },
-  categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
+  categories: ["summer", "autumn"],
+  season: "Summer & Autumn (May - Jun & Sep - Oct)",
 };
 
 export const RUDRANATH_TREK = {
@@ -478,18 +478,18 @@ async function fetchTreks(t = {}) {
         item.name?.toLowerCase().includes("panchachuli")
     )
   ) {
-    if (!cat || cat === "all" || cat === "summer" || isPostMonsoonCat || isUpcoming) {
+    if (!cat || cat === "all" || cat === "summer" || cat === "autumn" || isUpcoming) {
       const adaptedPanchachuli = {
         ...PANCHACHULI_TREK,
         category: {
           ...PANCHACHULI_TREK.category,
           name:
-            isPostMonsoonCat
-              ? "Monsoon Trek"
+            cat === "autumn"
+              ? "Autumn Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Monsoon Trek",
-          slug: isPostMonsoonCat ? "monsoon" : "summer",
+              : "Summer & Autumn Trek",
+          slug: cat === "autumn" ? "autumn" : "summer",
         },
       };
       list.push(adaptedPanchachuli);
