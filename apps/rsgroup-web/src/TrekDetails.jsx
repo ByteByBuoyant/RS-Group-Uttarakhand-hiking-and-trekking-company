@@ -896,7 +896,7 @@ const ADI_KAILASH_ATTRIBUTES = [
   { label: "Base Camp / Villages", value: "Gunji & Nabi Village, Dharchula" },
   { label: "Trek Distance", value: "~4 km (round trip depending on vehicle approach)" },
   { label: "Pickup & Drop", value: "Kathgodam Railway Station" },
-  { label: "Season", value: "Summer & Post-Monsoon (May–June & September–October)" },
+  { label: "Season", value: "Summer & Autumn (May–June & September–October)" },
   { label: "Best Time to Visit", value: "May to June (Clear mountain views) & September to October (Crisp autumn & golden valleys)" },
 ];
 
@@ -1037,7 +1037,7 @@ const PANCH_KEDAR_ATTRIBUTES = [
   { label: "Highest Overnight Stay", value: "Kedarnath – 3,583 m (11,755 ft)" },
   { label: "Difficulty Grade", value: "Moderate to Challenging" },
   { label: "Pickup & Drop", value: "Rishikesh Railway Station / Haridwar" },
-  { label: "Season", value: "Summer & Post-Monsoon (May–June & September–October)" },
+  { label: "Season", value: "Summer & Autumn (May–June & September–October)" },
   { label: "Best Time to Visit", value: "May to June & September to October" },
 ];
 
@@ -1711,7 +1711,9 @@ function TrekDetails() {
                 <h2 className="text-3xl font-display font-semibold mb-4 text-[#2b241d]">
                   {isNiti
                     ? `Why to do Summer & Winter Trek – ${c.title}?`
-                    : isPanchachuli || isRudranath || isAdiKailash || isPanchKedar
+                    : isAdiKailash
+                    ? `Why to do Summer & Autumn Trek – ${c.title}?`
+                    : isPanchachuli || isRudranath || isPanchKedar
                     ? `Why to do Summer & Monsoon Trek – ${c.title}?`
                     : isValleyOfFlowers
                     ? `Why to do Monsoon Trek – ${c.title}?`

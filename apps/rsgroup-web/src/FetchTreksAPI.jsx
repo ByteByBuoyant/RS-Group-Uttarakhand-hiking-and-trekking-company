@@ -309,16 +309,16 @@ export const ADI_KAILASH_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Summer & Monsoon Trek",
-    slug: "monsoon",
-    sort_order: 3,
+    name: "Summer & Autumn Trek",
+    slug: "summer",
+    sort_order: 2,
     status: true,
-    image: "category_valley_of_flowers.jpg",
+    image: "category_summer_monsoon.webp",
     short_description: "Sacred Himalayan pilgrimage to Chhota Kailash, Parvati Sarovar & Om Parvat.",
     icon: "Sun",
   },
-  categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
+  categories: ["summer", "autumn"],
+  season: "Summer & Autumn (May - Jun & Sep - Oct)",
 };
 
 export const PANCH_KEDAR_TREK = {
@@ -544,18 +544,18 @@ async function fetchTreks(t = {}) {
         item.name?.toLowerCase().includes("adi kailash")
     )
   ) {
-    if (!cat || cat === "all" || cat === "summer" || isPostMonsoonCat || isUpcoming) {
+    if (!cat || cat === "all" || cat === "summer" || cat === "autumn" || isUpcoming) {
       const adaptedAdiKailash = {
         ...ADI_KAILASH_TREK,
         category: {
           ...ADI_KAILASH_TREK.category,
           name:
-            isPostMonsoonCat
-              ? "Monsoon Trek"
+            cat === "autumn"
+              ? "Autumn Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Monsoon Trek",
-          slug: isPostMonsoonCat ? "monsoon" : "summer",
+              : "Summer & Autumn Trek",
+          slug: cat === "autumn" ? "autumn" : "summer",
         },
       };
       list.push(adaptedAdiKailash);
