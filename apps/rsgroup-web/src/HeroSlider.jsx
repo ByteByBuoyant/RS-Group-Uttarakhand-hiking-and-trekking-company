@@ -101,6 +101,19 @@ function HeroSlider() {
             isLocal: true,
           });
         }
+        if (!list.some((item) => item.slug === "customized-tours")) {
+          list.push({
+            id: "customized-tours-custom",
+            name: "Customized Tours",
+            slug: "customized-tours",
+            route: "/customized-tours",
+            icon: "Compass",
+            image: "category_customized_tours.jpg",
+            short_description:
+              "Your Journey, Your Way! Plan a personalized Uttarakhand trip based on your preferred destinations, travel dates, group size, and duration. We create travel experiences tailored just for you.",
+            isLocal: true,
+          });
+        }
         n(list);
       } catch (c) {
         console.error(c);
@@ -147,7 +160,7 @@ function HeroSlider() {
                 viewport={{ once: true }}
                 whileHover={{ y: -5, scale: 1.02 }}
                 whileTap={{ scale: 0.96 }}
-                onClick={() => t(`/alltreks?category=${s.slug}`)}
+                onClick={() => t(s.route || `/alltreks?category=${s.slug}`)}
                 className="w-full sm:w-[280px] shrink-0 bg-white rounded-2xl overflow-hidden border border-[#2b241d]/12 hover:border-[#f25b23]/50 active:border-[#f25b23] active:shadow-md shadow-sm cursor-pointer transition-all duration-200"
               >
                 {

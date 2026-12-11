@@ -22,7 +22,8 @@ function ScrollToTop() {
       "/faqs": "FAQs | RS Group Uttarakhand",
       "/cancellationPolicy": "Cancellation Policy | RS Group Uttarakhand",
       "/termsAndConditions": "Terms & Conditions | RS Group Uttarakhand",
-      "/privateTours": "Customized & Private Tours | RS Group Uttarakhand",
+      "/privateTours": "Customized Tours in Uttarakhand | RS Group Uttarakhand",
+      "/customized-tours": "Customized Tours in Uttarakhand | RS Group Uttarakhand",
     };
     if (titles[pathname]) {
       document.title = titles[pathname];
@@ -62,6 +63,7 @@ const TermsAndConditions = React.lazy(() => import("./TermsAndConditions"));
 const AboutUs = React.lazy(() => import("./AboutUs"));
 const FAQs = React.lazy(() => import("./FAQs"));
 const PrivateTours = React.lazy(() => import("./PrivateTours"));
+const CustomizedTours = React.lazy(() => import("./CustomizedTours"));
 const Signup = React.lazy(() => import("./Signup"));
 
 // Admin pages & components (lazy-loaded so visitors never download admin code)
@@ -125,7 +127,8 @@ function App() {
             />
             <Route path="/aboutUs" element={<AboutUs />} />
             <Route path="/faqs" element={<FAQs />} />
-            <Route path="/privateTours" element={<PrivateTours />} />
+            <Route path="/privateTours" element={<CustomizedTours />} />
+            <Route path="/customized-tours" element={<CustomizedTours />} />
             <Route path="/signup" element={<Signup />} />
           </Route>
 

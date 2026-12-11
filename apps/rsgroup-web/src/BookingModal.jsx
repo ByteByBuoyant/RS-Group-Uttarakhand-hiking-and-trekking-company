@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { X } from "lucide-react";
+import { WHATSAPP_NUMBER } from "@/lib/config";
 
 function BookingModal({ onClose: t, event: e }) {
   const [formData, setFormData] = useState({
@@ -11,7 +12,7 @@ function BookingModal({ onClose: t, event: e }) {
     email: "",
   });
 
-  const whatsappNumber = "919259376982";
+  const whatsappNumber = WHATSAPP_NUMBER;
 
   const handleSubmit = (c) => {
     c.preventDefault();
