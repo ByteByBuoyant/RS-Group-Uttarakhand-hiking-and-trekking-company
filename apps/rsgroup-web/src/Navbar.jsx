@@ -1,6 +1,6 @@
 import { useAuth } from "@/lib/AuthContext";
 import React, { useState, useEffect, useRef, useContext } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
 import { LogOut, Search, X, Menu } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { createPortal } from "react-dom";
@@ -29,6 +29,7 @@ const jLe = [
 
 function Navbar() {
   const t = useNavigate(),
+    location = useLocation(),
     [e, n] = React.useState(false),
     [a, o] = React.useState(false),
     [s, c] = React.useState(false),
@@ -103,15 +104,26 @@ function Navbar() {
         </div>
 
         <ul className="flex items-center gap-10 text-white font-bold text-[18px]">
-          {v.map((w) => (
-            <li
-              key={w.name}
-              onClick={() => t(w.path)}
-              className="cursor-pointer hover:text-white/90 hover:scale-105 transition-all duration-200 tracking-wide font-semibold"
-            >
-              {w.name}
-            </li>
-          ))}
+          {v.map((w) => {
+            const currentFull = location.pathname + location.search;
+            const isActive =
+              w.path === "/"
+                ? location.pathname === "/"
+                : w.path.includes("?")
+                ? currentFull.toLowerCase() === w.path.toLowerCase()
+                : location.pathname === w.path && !location.search.toLowerCase().includes("type=upcoming");
+            return (
+              <li
+                key={w.name}
+                onClick={() => t(w.path)}
+                className={`cursor-pointer hover:text-white hover:scale-105 active:scale-95 transition-all duration-150 tracking-wide font-semibold px-3 py-1 rounded-full ${
+                  isActive ? "bg-white/20 text-white shadow-sm" : "text-white/95"
+                }`}
+              >
+                {w.name}
+              </li>
+            );
+          })}
           <li>
             {y ? (
               <div className="flex items-center gap-3 bg-white/10 border border-white/20 rounded-full py-1 pl-3 pr-1.5">
@@ -140,13 +152,13 @@ function Navbar() {
       <div className="md:hidden flex items-center gap-1.5 sm:gap-2 shrink-0">
         <button
           onClick={() => c((w) => !w)}
-          className="p-2 rounded-xl bg-white/10 border border-white/20 text-white hover:bg-white/20"
+          className="p-2 rounded-xl bg-white/15 border border-white/25 text-white hover:bg-white/25 active:scale-90 active:bg-white/30 transition-all duration-150"
         >
           <Search size={20} />
         </button>
         <button
           onClick={k}
-          className="p-2 rounded-xl bg-white/10 border border-white/20 text-white hover:bg-white/20"
+          className="p-2 rounded-xl bg-white/15 border border-white/25 text-white hover:bg-white/25 active:scale-90 active:bg-white/30 transition-all duration-150"
         >
           {e ? <X size={20} /> : <Menu size={20} />}
         </button>
@@ -205,42 +217,61 @@ function Navbar() {
             transition={{ duration: 0.2 }}
             className="absolute right-4 top-full mt-2 w-72 md:hidden bg-[#f4ede1]/95 backdrop-blur-xl border border-[#2b241d]/12 rounded-2xl shadow-2xl shadow-[rgba(43,36,29,0.12)] p-4 z-40"
           >
-            <ul className="flex flex-col space-y-2">
-              {v.map((w) => (
-                <li key={w.name}>
-                  <button
-                    onClick={() => {
-                      t(w.path);
-                      n(false);
-                    }}
-                    className="w-full text-left px-4 py-2.5 rounded-xl text-[#2b241d] font-medium hover:bg-[#efe5d5]/30"
-                  >
-                    {w.name}
-                  </button>
-                </li>
-              ))}
+            <ul className="flex flex-col space-y-1.5">
+              {v.map((w) => {
+                const currentFull = location.pathname + location.search;
+                const isActive =
+                  w.path === "/"
+                    ? location.pathname === "/"
+                    : w.path.includes("?")
+                    ? currentFull.toLowerCase() === w.path.toLowerCase()
+                    : location.pathname === w.path && !location.search.toLowerCase().includes("type=upcoming");
+                return (
+                  <li key={w.name}>
+                    <motion.button
+                      whileTap={{ scale: 0.96 }}
+                      onClick={() => {
+                        t(w.path);
+                        n(false);
+                      }}
+                      className={`w-full flex items-center justify-between text-left px-4 py-2.5 rounded-xl font-semibold transition-all duration-150 active:scale-[0.97] active:bg-[#f25b23]/20 ${
+                        isActive
+                          ? "bg-[#f25b23]/15 text-[#f25b23] border border-[#f25b23]/30"
+                          : "text-[#2b241d] hover:bg-[#efe5d5]/60"
+                      }`}
+                    >
+                      <span>{w.name}</span>
+                      {isActive && (
+                        <span className="w-2 h-2 rounded-full bg-[#f25b23]" />
+                      )}
+                    </motion.button>
+                  </li>
+                );
+              })}
               <li className="pt-2">
                 {y ? (
-                  <button
+                  <motion.button
+                    whileTap={{ scale: 0.96 }}
                     onClick={() => {
                       m();
                       n(false);
                     }}
-                    className="w-full flex items-center justify-center gap-2 bg-[#efe5d5]/30 hover:bg-red-500/10 hover:text-red-400 border border-[#2b241d]/12 text-[#2b241d] font-semibold py-3 rounded-xl transition-all duration-200"
+                    className="w-full flex items-center justify-center gap-2 bg-[#efe5d5]/40 hover:bg-red-500/10 active:scale-95 border border-[#2b241d]/12 text-[#2b241d] font-semibold py-3 rounded-xl transition-all duration-150"
                   >
                     <LogOut size={16} />
                     <span>Logout ({y.given_name})</span>
-                  </button>
+                  </motion.button>
                 ) : (
-                  <button
+                  <motion.button
+                    whileTap={{ scale: 0.96 }}
                     onClick={() => {
                       o(true);
                       n(false);
                     }}
-                    className="w-full bg-gradient-to-r from-[#f25b23] to-[#f25b23] text-[#2b241d] font-semibold py-3 rounded-xl shadow-lg"
+                    className="w-full bg-gradient-to-r from-[#f25b23] to-[#f25b23] text-white font-semibold py-3 rounded-xl shadow-lg active:scale-95 transition-all duration-150"
                   >
                     Login
-                  </button>
+                  </motion.button>
                 )}
               </li>
             </ul>

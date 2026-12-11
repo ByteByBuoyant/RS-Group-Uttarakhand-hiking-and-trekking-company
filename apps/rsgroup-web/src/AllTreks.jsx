@@ -206,9 +206,10 @@ function AllTreks() {
             <div className="flex flex-wrap gap-3 mb-8">
               {b.map((w) => (
                 <button
+                  key={w.value}
                   onClick={() => c(w.value)}
-                  className={`px-4 py-2 text-sm rounded-full font-medium border transition
-                ${s === w.value ? "bg-gradient-to-r from-[#f25b23] to-[#f25b23] text-[#2b241d] border-transparent shadow-lg shadow-[rgba(43,36,29,0.12)]" : "bg-[#efe5d5]/60 border border-[#2b241d]/12 backdrop-blur-md text-[#2b241d] border-gray-300 hover:border-[#f25b23]"}`}
+                  className={`px-4 py-2 text-sm rounded-full font-medium border transition-all duration-150 active:scale-95
+                ${s === w.value ? "bg-gradient-to-r from-[#f25b23] to-[#f25b23] text-white border-transparent shadow-lg shadow-[rgba(43,36,29,0.12)]" : "bg-[#efe5d5]/60 border border-[#2b241d]/12 backdrop-blur-md text-[#2b241d] border-gray-300 hover:border-[#f25b23] active:bg-[#f25b23]/15"}`}
                 >
                   {w.label}
                 </button>

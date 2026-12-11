@@ -16,9 +16,10 @@ function TrekCard({ event: t, className }) {
         scale: 1.02,
         boxShadow: "0 20px 40px rgba(43, 36, 29, 0.12)",
       }}
+      whileTap={{ scale: 0.98 }}
       className={`relative bg-white rounded-2xl overflow-hidden 
-                 border border-[#2b241d]/12 hover:border-[#f25b23]/30
-                 transition-all duration-300 ${className}`}
+                 border border-[#2b241d]/12 hover:border-[#f25b23]/30 active:border-[#f25b23]
+                 transition-all duration-200 ${className}`}
     >
       <div className="relative h-48 overflow-hidden group">
         <img
@@ -64,8 +65,8 @@ function TrekCard({ event: t, className }) {
             }}
             className="group flex items-center justify-center gap-2 
                        px-5 py-2 rounded-full text-[#f4ede1] font-medium text-sm
-                       bg-[#f25b23] hover:bg-[#2b241d]
-                       transition-all duration-300"
+                       bg-[#f25b23] hover:bg-[#2b241d] active:bg-[#2b241d] active:scale-95
+                       transition-all duration-200"
           >
             Learn More
             <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />

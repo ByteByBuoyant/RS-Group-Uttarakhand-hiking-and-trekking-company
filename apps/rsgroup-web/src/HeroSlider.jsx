@@ -145,9 +145,10 @@ function HeroSlider() {
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
-                whileHover={{ y: -5 }}
+                whileHover={{ y: -5, scale: 1.02 }}
+                whileTap={{ scale: 0.96 }}
                 onClick={() => t(`/alltreks?category=${s.slug}`)}
-                className="w-full sm:w-[280px] shrink-0 bg-white rounded-2xl overflow-hidden border border-[#2b241d]/12 hover:border-[#f25b23]/40 shadow-sm cursor-pointer transition-all duration-300"
+                className="w-full sm:w-[280px] shrink-0 bg-white rounded-2xl overflow-hidden border border-[#2b241d]/12 hover:border-[#f25b23]/50 active:border-[#f25b23] active:shadow-md shadow-sm cursor-pointer transition-all duration-200"
               >
                 {
                   <div className="relative h-36 w-full">
