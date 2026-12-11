@@ -56,7 +56,9 @@ function Footer() {
                     <Mail className="w-5 h-5 text-[#f25b23]" />
                   </a>
                   <a
-                    href="#"
+                    href="https://youtube.com/@rsgrouputtarakhand?si=FcmQvnWIGdHYcAX6"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-2 rounded-full bg-[#efe5d5]/30 hover:bg-[#efe5d5]/50 border border-[#2b241d]/12 text-[#2b241d] transition"
                   >
                     <Youtube className="w-5 h-5 text-[#f25b23]" />
