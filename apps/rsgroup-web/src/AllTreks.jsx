@@ -96,6 +96,8 @@ function AllTreks() {
             ? "/adi_kailash_card.jpg"
             : j.slug === "panch-kedar-yatra" || j.id === "panch-kedar"
             ? "/panch_kedar_card.jpg"
+            : j.slug === "ali-bedni-bugyal-trek" || j.id === "ali-bedni-bugyal"
+            ? "/ali_bedni_bugyal_card.jpg"
             : j.featured_image
             ? (j.featured_image.startsWith("/") ? j.featured_image : `${BACKEND_STORAGE_URL}/${j.featured_image}`)
             : "https://rsgrouputtarakhand.in/images/trek_list_home.JPG",
@@ -117,6 +119,8 @@ function AllTreks() {
             ? "/adi_kailash_banner.jpg"
             : j.slug === "panch-kedar-yatra" || j.id === "panch-kedar"
             ? "/panch_kedar_banner.jpg"
+            : j.slug === "ali-bedni-bugyal-trek" || j.id === "ali-bedni-bugyal"
+            ? "/ali_bedni_bugyal_card.jpg"
             : j.banner_image
             ? (j.banner_image.startsWith("/") ? j.banner_image : `${BACKEND_STORAGE_URL}/${j.banner_image}`)
             : "https://rsgrouputtarakhand.in/images/trek_banner.JPG",
@@ -144,7 +148,10 @@ function AllTreks() {
     categoryList.push({ name: "Summer Trek", slug: "summer" });
   }
   if (!categoryList.some((item) => item.slug === "monsoon" || item.slug === "post-monsoon")) {
-    categoryList.push({ name: "Post-Monsoon Trek", slug: "monsoon" });
+    categoryList.push({ name: "Monsoon Trek", slug: "monsoon" });
+  }
+  if (!categoryList.some((item) => item.slug === "autumn")) {
+    categoryList.push({ name: "Autumn Trek", slug: "autumn" });
   }
 
   const b = [
@@ -161,7 +168,9 @@ function AllTreks() {
         w.slug === "summer"
           ? "Summer Trek"
           : w.slug === "monsoon" || w.slug === "post-monsoon"
-          ? "Post-Monsoon Trek"
+          ? "Monsoon Trek"
+          : w.slug === "autumn"
+          ? "Autumn Trek"
           : w.name,
       value: w.slug,
     })),

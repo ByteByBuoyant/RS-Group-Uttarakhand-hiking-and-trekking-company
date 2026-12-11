@@ -22,6 +22,7 @@ import fetchTreks, {
   VALLEY_OF_FLOWERS_TREK,
   ADI_KAILASH_TREK,
   PANCH_KEDAR_TREK,
+  ALI_BEDNI_BUGYAL_TREK,
 } from "./FetchTreksAPI";
 import BookingModal from "./BookingModal";
 import ItineraryRequestModal from "./ItineraryRequestModal";
@@ -1100,6 +1101,8 @@ function TrekDetails() {
         ? ADI_KAILASH_TREK
         : slug === "panch-kedar-yatra" || slug?.toLowerCase().includes("panch-kedar")
         ? PANCH_KEDAR_TREK
+        : slug === "ali-bedni-bugyal-trek" || slug === "ali-bedni-bugyal" || slug?.toLowerCase().includes("ali-bedni")
+        ? ALI_BEDNI_BUGYAL_TREK
         : null),
     [c, setTrekEvent] = React.useState(initialEvent),
     [d, u] = React.useState(!1),
@@ -1179,6 +1182,15 @@ function TrekDetails() {
     slug === "panch-kedar-yatra" ||
     slug?.toLowerCase().includes("panch-kedar");
 
+  const isAliBedni =
+    c?.slug === "ali-bedni-bugyal-trek" ||
+    c?.slug === "ali-bedni-bugyal" ||
+    c?.id === "ali-bedni-bugyal" ||
+    c?.title?.toLowerCase().includes("ali bedni") ||
+    slug === "ali-bedni-bugyal-trek" ||
+    slug === "ali-bedni-bugyal" ||
+    slug?.toLowerCase().includes("ali-bedni");
+
   React.useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [slug]);
@@ -1203,6 +1215,8 @@ function TrekDetails() {
         setTrekEvent(ADI_KAILASH_TREK);
       } else if (slug === "panch-kedar-yatra" || slug?.toLowerCase().includes("panch-kedar")) {
         setTrekEvent(PANCH_KEDAR_TREK);
+      } else if (slug === "ali-bedni-bugyal-trek" || slug === "ali-bedni-bugyal" || slug?.toLowerCase().includes("ali-bedni")) {
+        setTrekEvent(ALI_BEDNI_BUGYAL_TREK);
       } else {
         fetchTreks().then((treks) => {
           const found = treks.find((item) => item.slug === slug);
@@ -1233,6 +1247,8 @@ function TrekDetails() {
                   ? "/adi_kailash_card.jpg"
                   : found.slug === "panch-kedar-yatra"
                   ? "/panch_kedar_card.jpg"
+                  : found.slug === "ali-bedni-bugyal-trek"
+                  ? "/ali_bedni_bugyal_card.jpg"
                   : found.featured_image?.startsWith("/")
                   ? found.featured_image
                   : `${BACKEND_STORAGE_URL}/${found.featured_image}`,
@@ -1255,6 +1271,8 @@ function TrekDetails() {
                   ? "/adi_kailash_banner.jpg"
                   : found.slug === "panch-kedar-yatra"
                   ? "/panch_kedar_banner.jpg"
+                  : found.slug === "ali-bedni-bugyal-trek"
+                  ? "/ali_bedni_bugyal_card.jpg"
                   : found.banner_image?.startsWith("/")
                   ? found.banner_image
                   : `${BACKEND_STORAGE_URL}/${found.banner_image}`,
@@ -1315,6 +1333,11 @@ function TrekDetails() {
       w(!1);
       return;
     }
+    if (isAliBedni) {
+      v([]);
+      w(!1);
+      return;
+    }
     c?.id &&
       GTe(c.id)
         .then(v)
@@ -1323,7 +1346,7 @@ function TrekDetails() {
           v([]);
         })
         .finally(() => w(!1));
-  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar]);
+  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar, isAliBedni]);
 
   const [_, C] = React.useState([]),
     [N, j] = React.useState([]),
@@ -1384,6 +1407,12 @@ function TrekDetails() {
       P(!1);
       return;
     }
+    if (isAliBedni) {
+      C([]);
+      j([]);
+      P(!1);
+      return;
+    }
     c?.id &&
       Promise.all([_X(c.id), CX(c.id)])
         .then(([Q, be]) => {
@@ -1396,7 +1425,7 @@ function TrekDetails() {
           j([]);
         })
         .finally(() => P(!1));
-  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar]);
+  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar, isAliBedni]);
 
   const [D, U] = React.useState([]),
     [H, Z] = React.useState(!0);
@@ -1447,6 +1476,16 @@ function TrekDetails() {
       Z(!1);
       return;
     }
+    if (isAliBedni) {
+      U([
+        { label: "Region", value: "Garhwal Himalayas, Chamoli, Uttarakhand" },
+        { label: "Base Village", value: "Lohajung / Wan Village" },
+        { label: "Season", value: "Autumn (September to November)" },
+        { label: "Difficulty Level", value: "Easy to Moderate" },
+      ]);
+      Z(!1);
+      return;
+    }
     c?.id &&
       MX(c.id)
         .then((Q) => U(Q || []))
@@ -1455,7 +1494,7 @@ function TrekDetails() {
           U([]);
         })
         .finally(() => Z(!1));
-  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar]);
+  }, [c, isKedarkantha, isKuariPass, isBrahmatal, isNiti, isPanchachuli, isRudranath, isValleyOfFlowers, isAdiKailash, isPanchKedar, isAliBedni]);
 
   const defaultFaqs = [
     {
@@ -1673,9 +1712,11 @@ function TrekDetails() {
                   {isNiti
                     ? `Why to do Summer & Winter Trek – ${c.title}?`
                     : isPanchachuli || isRudranath || isAdiKailash || isPanchKedar
-                    ? `Why to do Summer & Post-Monsoon Trek – ${c.title}?`
+                    ? `Why to do Summer & Monsoon Trek – ${c.title}?`
                     : isValleyOfFlowers
-                    ? `Why to do Post-Monsoon Trek – ${c.title}?`
+                    ? `Why to do Monsoon Trek – ${c.title}?`
+                    : isAliBedni
+                    ? `Why to do Autumn Trek – ${c.title}?`
                     : `Why to do ${c?.category?.name || "Winter Trek"} – ${c.title}?`}
                 </h2>
               }

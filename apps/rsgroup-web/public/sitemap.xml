@@ -56,6 +56,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.rsgrouputtarakhand.in/treks/ali-bedni-bugyal-trek</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.rsgrouputtarakhand.in/aboutUs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

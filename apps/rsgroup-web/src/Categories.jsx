@@ -172,27 +172,6 @@ function Categories() {
             />
           </button>
         </DivTag>
-
-        {/* Suggestion Chips */}
-        <DivTag
-          className="w-full flex flex-wrap gap-2 sm:gap-3 justify-center px-1"
-          {...(!shouldReduceMotion && {
-            initial: { opacity: 0, y: 15 },
-            animate: { opacity: 1, y: 0 },
-            transition: { delay: 0.55, duration: 0.8 }
-          })}
-        >
-          {["Winter summits", "High-altitude passes", "Hidden alpine lakes"].map((chip) => (
-            <button
-              key={chip}
-              onClick={() => navigate(`/alltreks?search=${encodeURIComponent(chip)}`)}
-              className="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 bg-white/65 backdrop-blur-md border border-[#2b241d]/15 rounded-full text-xs sm:text-sm font-bold text-[#2b241d] hover:bg-white/90 hover:border-[#f25b23]/30 transition-all duration-200 shadow-sm whitespace-nowrap"
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#f25b23] shrink-0" />
-              {chip}
-            </button>
-          ))}
-        </DivTag>
       </div>
     </div>
   );

@@ -17,6 +17,7 @@ const jLe = [
   "Valley of Flowers",
   "Adi Kailash & Om Parvat Yatra",
   "Panch Kedar Yatra",
+  "Ali Bedni Bugyal Trek",
   "Kuari Pass Trek",
   "Har Ki Dun Trek",
   "Dayara Bugyal",

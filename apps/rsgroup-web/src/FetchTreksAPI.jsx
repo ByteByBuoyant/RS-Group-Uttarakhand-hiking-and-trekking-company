@@ -198,7 +198,7 @@ export const PANCHACHULI_TREK = {
     icon: "Sun",
   },
   categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Post-Monsoon (May - Jun & Sep - Oct)",
+  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
 };
 
 export const RUDRANATH_TREK = {
@@ -229,7 +229,7 @@ export const RUDRANATH_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Summer & Post-Monsoon Trek",
+    name: "Summer & Monsoon Trek",
     slug: "monsoon",
     sort_order: 3,
     status: true,
@@ -238,7 +238,7 @@ export const RUDRANATH_TREK = {
     icon: "Sun",
   },
   categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Post-Monsoon (May - Jun & Sep - Oct)",
+  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
 };
 
 export const VALLEY_OF_FLOWERS_TREK = {
@@ -269,7 +269,7 @@ export const VALLEY_OF_FLOWERS_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Post-Monsoon Trek",
+    name: "Monsoon Trek",
     slug: "monsoon",
     sort_order: 3,
     status: true,
@@ -278,7 +278,7 @@ export const VALLEY_OF_FLOWERS_TREK = {
     icon: "CloudRain",
   },
   categories: ["monsoon", "post-monsoon"],
-  season: "July to September (Post-Monsoon & Bloom Season)",
+  season: "July to September (Monsoon & Bloom Season)",
 };
 
 export const ADI_KAILASH_TREK = {
@@ -309,7 +309,7 @@ export const ADI_KAILASH_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Summer & Post-Monsoon Trek",
+    name: "Summer & Monsoon Trek",
     slug: "monsoon",
     sort_order: 3,
     status: true,
@@ -318,7 +318,7 @@ export const ADI_KAILASH_TREK = {
     icon: "Sun",
   },
   categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Post-Monsoon (May - Jun & Sep - Oct)",
+  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
 };
 
 export const PANCH_KEDAR_TREK = {
@@ -349,7 +349,7 @@ export const PANCH_KEDAR_TREK = {
   status: 1,
   category: {
     id: 3,
-    name: "Summer & Post-Monsoon Trek",
+    name: "Summer & Monsoon Trek",
     slug: "monsoon",
     sort_order: 3,
     status: true,
@@ -358,7 +358,46 @@ export const PANCH_KEDAR_TREK = {
     icon: "Sun",
   },
   categories: ["summer", "monsoon", "post-monsoon"],
-  season: "Summer & Post-Monsoon (May - Jun & Sep - Oct)",
+  season: "Summer & Monsoon (May - Jun & Sep - Oct)",
+};
+
+export const ALI_BEDNI_BUGYAL_TREK = {
+  id: "ali-bedni-bugyal",
+  category_id: 4,
+  name: "ALI BEDNI BUGYAL TREK",
+  title: "ALI BEDNI BUGYAL TREK",
+  slug: "ali-bedni-bugyal-trek",
+  location: "Chamoli, Uttarakhand",
+  venue: "Lohajung / Wan Village",
+  difficulty: "Easy to Moderate",
+  grade: "Easy to Moderate",
+  duration_days: 5,
+  duration_nights: 4,
+  days: "5 Days / 4 Nights",
+  max_altitude: 12130,
+  altitude: 12130,
+  price: "7500.00",
+  featured_image: "/ali_bedni_bugyal_card.jpg",
+  image: "/ali_bedni_bugyal_card.jpg",
+  banner_image: "/ali_bedni_bugyal_card.jpg",
+  url: "/treks/ali-bedni-bugyal-trek",
+  short_description: "Twin Alpine Meadows of Garhwal & Panoramic Views of Mt. Trishul & Nanda Ghunti",
+  why_choose: `<p><strong>Ali Bedni Bugyal Trek</strong> takes you across two of India's grandest high-altitude alpine meadows in the Garhwal Himalayas of Chamoli, Uttarakhand.</p><p>Set against sweeping panoramic views of <strong>Mt. Trishul</strong> and <strong>Mt. Nanda Ghunti</strong>, the vast rolling grasslands of Ali Bugyal and Bedni Bugyal turn into a golden-and-emerald Himalayan paradise during the autumn season.</p><p><em>Detailed day-by-day itinerary and package specifics will be updated soon.</em></p>`,
+  is_upcoming: true,
+  is_popular: true,
+  status: 1,
+  category: {
+    id: 4,
+    name: "Autumn Trek",
+    slug: "autumn",
+    sort_order: 4,
+    status: true,
+    image: "category_autumn.jpg",
+    short_description: "Golden alpine meadows, crisp mountain air & clear Himalayan views.",
+    icon: "Leaf",
+  },
+  categories: ["autumn"],
+  season: "September to November (Autumn)",
 };
 
 async function fetchTreks(t = {}) {
@@ -446,10 +485,10 @@ async function fetchTreks(t = {}) {
           ...PANCHACHULI_TREK.category,
           name:
             isPostMonsoonCat
-              ? "Post-Monsoon Trek"
+              ? "Monsoon Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Post-Monsoon Trek",
+              : "Summer & Monsoon Trek",
           slug: isPostMonsoonCat ? "monsoon" : "summer",
         },
       };
@@ -472,10 +511,10 @@ async function fetchTreks(t = {}) {
           ...RUDRANATH_TREK.category,
           name:
             isPostMonsoonCat
-              ? "Post-Monsoon Trek"
+              ? "Monsoon Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Post-Monsoon Trek",
+              : "Summer & Monsoon Trek",
           slug: isPostMonsoonCat ? "monsoon" : "summer",
         },
       };
@@ -512,10 +551,10 @@ async function fetchTreks(t = {}) {
           ...ADI_KAILASH_TREK.category,
           name:
             isPostMonsoonCat
-              ? "Post-Monsoon Trek"
+              ? "Monsoon Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Post-Monsoon Trek",
+              : "Summer & Monsoon Trek",
           slug: isPostMonsoonCat ? "monsoon" : "summer",
         },
       };
@@ -538,14 +577,27 @@ async function fetchTreks(t = {}) {
           ...PANCH_KEDAR_TREK.category,
           name:
             isPostMonsoonCat
-              ? "Post-Monsoon Trek"
+              ? "Monsoon Trek"
               : cat === "summer"
               ? "Summer Trek"
-              : "Summer & Post-Monsoon Trek",
+              : "Summer & Monsoon Trek",
           slug: isPostMonsoonCat ? "monsoon" : "summer",
         },
       };
       list.push(adaptedPanchKedar);
+    }
+  }
+
+  // 10. Ali Bedni Bugyal Trek
+  if (
+    !list.some(
+      (item) =>
+        item.slug === "ali-bedni-bugyal-trek" ||
+        item.name?.toLowerCase().includes("ali bedni")
+    )
+  ) {
+    if (!cat || cat === "all" || cat === "autumn" || isUpcoming) {
+      list.push(ALI_BEDNI_BUGYAL_TREK);
     }
   }
 

@@ -3,11 +3,11 @@ import fetchCategories, { STATIC_CATEGORIES } from "./FetchCategoriesAPI";
 const az = fetchCategories;
 import React, { useState, useEffect, useRef, useContext } from "react";
 import { useNavigate } from "react-router-dom";
-import { Mountain, Snowflake, Sun, CloudRain, Compass } from "lucide-react";
+import { Mountain, Snowflake, Sun, CloudRain, Compass, Leaf } from "lucide-react";
 import { BACKEND_STORAGE_URL } from "@/lib/config";
 import { motion } from "framer-motion";
 
-const ICON_MAP = { Snowflake, Sun, CloudRain, Compass };
+const ICON_MAP = { Snowflake, Sun, CloudRain, Compass, Leaf };
 
 function HeroSlider() {
   const t = useNavigate(),
@@ -44,7 +44,7 @@ function HeroSlider() {
           if (item.slug === "monsoon" || item.slug === "post-monsoon") {
             return {
               ...item,
-              name: "Post-Monsoon Trek",
+              name: "Monsoon Trek",
               short_description:
                 "Crisp mountain air, crystal clear peaks & golden meadows.",
             };
@@ -68,18 +68,38 @@ function HeroSlider() {
           };
           const customMonsoon = {
             id: "monsoon-custom",
-            name: "Post-Monsoon Trek",
+            name: "Monsoon Trek",
             slug: "monsoon",
             icon: "CloudRain",
             image: "category_valley_of_flowers.jpg",
             short_description: "Crisp mountain air, crystal clear peaks & golden meadows.",
             isLocal: true,
           };
+          const customAutumn = {
+            id: "autumn-custom",
+            name: "Autumn Trek",
+            slug: "autumn",
+            icon: "Leaf",
+            image: "category_autumn.jpg",
+            short_description: "Golden alpine meadows, crisp mountain air & clear Himalayan views.",
+            isLocal: true,
+          };
           if (winterIndex !== -1) {
-            list.splice(winterIndex + 1, 0, customSummer, customMonsoon);
+            list.splice(winterIndex + 1, 0, customSummer, customMonsoon, customAutumn);
           } else {
-            list.push(customSummer, customMonsoon);
+            list.push(customSummer, customMonsoon, customAutumn);
           }
+        }
+        if (!list.some((item) => item.slug === "autumn")) {
+          list.push({
+            id: "autumn-custom",
+            name: "Autumn Trek",
+            slug: "autumn",
+            icon: "Leaf",
+            image: "category_autumn.jpg",
+            short_description: "Golden alpine meadows, crisp mountain air & clear Himalayan views.",
+            isLocal: true,
+          });
         }
         n(list);
       } catch (c) {

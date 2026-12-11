@@ -43,6 +43,8 @@ function HomePage() {
             ? "/adi_kailash_card.jpg"
             : m.slug === "panch-kedar-yatra" || m.id === "panch-kedar"
             ? "/panch_kedar_card.jpg"
+            : m.slug === "ali-bedni-bugyal-trek" || m.id === "ali-bedni-bugyal"
+            ? "/ali_bedni_bugyal_card.jpg"
             : m.featured_image
             ? (m.featured_image.startsWith("/") ? m.featured_image : `${BACKEND_STORAGE_URL}/${m.featured_image}`)
             : "https://rsgrouputtarakhand.in/images/trek_list_home.JPG",
@@ -64,6 +66,8 @@ function HomePage() {
             ? "/adi_kailash_banner.jpg"
             : m.slug === "panch-kedar-yatra" || m.id === "panch-kedar"
             ? "/panch_kedar_banner.jpg"
+            : m.slug === "ali-bedni-bugyal-trek" || m.id === "ali-bedni-bugyal"
+            ? "/ali_bedni_bugyal_card.jpg"
             : m.banner_image
             ? (m.banner_image.startsWith("/") ? m.banner_image : `${BACKEND_STORAGE_URL}/${m.banner_image}`)
             : "https://rsgrouputtarakhand.in/images/trek_banner.JPG",
