@@ -241,6 +241,46 @@ export const RUDRANATH_TREK = {
   season: "Summer & Monsoon (May - Jun & Sep - Oct)",
 };
 
+export const MADHYAMAHESHWAR_TREK = {
+  id: "madhyamaheshwar",
+  category_id: 3,
+  name: "MADHYAMAHESHWAR YATRA TREK",
+  title: "MADHYAMAHESHWAR YATRA TREK",
+  slug: "madhyamaheshwar-yatra-trek",
+  location: "Rudraprayag, Uttarakhand",
+  venue: "Ransi Village, Ukhimath",
+  difficulty: "Easy to Moderate",
+  grade: "Easy to Moderate",
+  duration_days: 4,
+  duration_nights: 3,
+  days: "4 Days / 3 Nights",
+  max_altitude: 11500,
+  altitude: 11500,
+  price: "7500.00",
+  featured_image: "/madhyamaheshwar_card.jpg",
+  image: "/madhyamaheshwar_card.jpg",
+  banner_image: "/madhyamaheshwar_banner.jpg",
+  itinerary_pdf: "/madhyamaheshwar_itinerary.pdf",
+  url: "/treks/madhyamaheshwar-yatra-trek",
+  short_description: "The Second Kedar & Sacred Himalayan Shrine with Majestic Chaukhamba Views",
+  why_choose: `<p>The <strong>Madhyamaheshwar Temple Trek</strong> is one of the most scenic and spiritual treks in the Garhwal Himalayas. Part of the sacred <strong>Panch Kedar</strong> pilgrimage, this trek takes you through beautiful Himalayan forests, remote villages, and high-altitude meadows.</p><p>At <strong>11,500 feet</strong>, the temple offers mesmerizing views of the majestic <strong>Chaukhamba range</strong>, making it a perfect trek for adventure lovers and spiritual seekers.</p><p><strong>Expedition Highlights:</strong></p><p>• <strong>The Second Kedar Shrine:</strong> Visit the sacred Madhyamaheshwar Temple and witness the soul-stirring evening Aarti echoing across the valley.</p><p>• <strong>Budha Madhyamaheshwar &amp; Nandi Kund:</strong> Hike early morning to Budha Madhyamaheshwar for breathtaking reflections of the majestic Chaukhamba peak in Nandi Kund.</p><p>• <strong>Scenic Garhwal Trail:</strong> Trek from Ransi Village through Goundar, Bantoli, dense Himalayan forests, and serene alpine meadows.</p><p>• <strong>Cultural Sightseeing En Route:</strong> Witness Devprayag Sangam, Dhari Devi, and Omkareshwar Temple at Ukhimath (time permitting).</p>`,
+  is_upcoming: true,
+  is_popular: true,
+  status: 1,
+  category: {
+    id: 3,
+    name: "Summer, Monsoon & Autumn Trek",
+    slug: "summer",
+    sort_order: 3,
+    status: true,
+    image: "category_valley_of_flowers.jpg",
+    short_description: "Experience divine Panch Kedar shrines, alpine meadows & majestic Chaukhamba peaks.",
+    icon: "Sun",
+  },
+  categories: ["summer", "monsoon", "post-monsoon", "autumn"],
+  season: "Summer, Monsoon & Autumn (May - Jun & Sep - Nov)",
+};
+
 export const VALLEY_OF_FLOWERS_TREK = {
   id: "valley-of-flowers",
   category_id: 3,
@@ -519,6 +559,33 @@ async function fetchTreks(t = {}) {
         },
       };
       list.push(adaptedRudranath);
+    }
+  }
+
+  // 6b. Madhyamaheshwar Yatra Trek (Summer, Monsoon & Autumn)
+  if (
+    !list.some(
+      (item) =>
+        item.slug === "madhyamaheshwar-yatra-trek" ||
+        item.name?.toLowerCase().includes("madhyamaheshwar")
+    )
+  ) {
+    if (!cat || cat === "all" || cat === "summer" || isPostMonsoonCat || cat === "autumn" || isUpcoming) {
+      const adaptedMadhya = {
+        ...MADHYAMAHESHWAR_TREK,
+        category: {
+          ...MADHYAMAHESHWAR_TREK.category,
+          name: isPostMonsoonCat
+            ? "Monsoon Trek"
+            : cat === "autumn"
+            ? "Autumn Trek"
+            : cat === "summer"
+            ? "Summer Trek"
+            : "Summer, Monsoon & Autumn Trek",
+          slug: isPostMonsoonCat ? "monsoon" : cat === "autumn" ? "autumn" : "summer",
+        },
+      };
+      list.push(adaptedMadhya);
     }
   }
 

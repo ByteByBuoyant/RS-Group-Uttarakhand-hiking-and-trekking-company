@@ -19,6 +19,7 @@ import fetchTreks, {
   NITI_VALLEY_TREK,
   PANCHACHULI_TREK,
   RUDRANATH_TREK,
+  MADHYAMAHESHWAR_TREK,
   VALLEY_OF_FLOWERS_TREK,
   ADI_KAILASH_TREK,
   PANCH_KEDAR_TREK,
@@ -701,6 +702,109 @@ const RUDRANATH_GALLERY = [
   "/rudranath_gallery_8.jpg",
 ];
 
+const MADHYAMAHESHWAR_ITINERARY = [
+  {
+    day: 1,
+    title: "RISHIKESH TO RANSI AND TREK TO BANTOLI",
+    altitude: "Ransi / Goundar / Bantoli",
+    details: `<p><strong>Drive: 200 km | 9-10 Hours &amp; Trek: 6 km</strong></p>
+<p>• The journey starts with an early morning pickup from Rishikesh.</p>
+<p>• After breakfast, continue along the scenic mountain highway witnessing Devprayag Sangam, Holy Ganga River, Dhari Devi, and Omkareshwar Temple at Ukhimath (depending on time).</p>
+<p>• Around lunchtime, reach Ransi — the last village accessible by road.</p>
+<p>• From Ransi, begin a 6 km trek leading to Goundar and Bantoli.</p>
+<p>• Reach the hotel/stay by evening, relax, and attend a briefing session by our qualified Trek Leader.</p>
+<p>• Dinner with fellow trekkers and overnight stay.</p>`,
+  },
+  {
+    day: 2,
+    title: "BANTOLI TO MADHYAMAHESHWAR",
+    altitude: "3,505 m / 11,500 ft",
+    details: `<p><strong>Trek: 11 km | 7-8 Hours</strong></p>
+<p>• Start the morning with breakfast before beginning the ascent from base towards Madhyamaheshwar.</p>
+<p>• Enjoy a packed lunch or hot lunch at scenic stops along the trail.</p>
+<p>• Reach Madhyamaheshwar by evening, where your Trek Leader conducts a light exercise and stretching session.</p>
+<p>• Witness the divine evening Aarti and feel the spiritual energy echoing across the entire valley.</p>
+<p>• Dinner with fellow trekkers and overnight stay in a homestay / guest house.</p>`,
+  },
+  {
+    day: 3,
+    title: "MADHYAMAHESHWAR TO BUDHA MADHYAMAHESHWAR & BACK TO BANTOLI",
+    altitude: "Descent to Bantoli",
+    details: `<p><strong>Trek: 13 km | 7-8 Hours</strong></p>
+<p>• The most scenic day starts early in the morning with a hike to Budha Madhyamaheshwar.</p>
+<p>• Witness the majestic Chaukhamba Peak and its breathtaking reflection in the serene Nandi Kund.</p>
+<p>• Have breakfast en route and continue your descent back to Bantoli.</p>
+<p>• After reaching base and resting, join the debriefing session with certificate distribution and experience sharing.</p>
+<p>• Dinner with fellow trekkers and overnight stay in a homestay / guest house.</p>`,
+  },
+  {
+    day: 4,
+    title: "BANTOLI TO RANSI AND DRIVE TO RISHIKESH",
+    altitude: "Drive back to Rishikesh",
+    details: `<p><strong>Trek: 6 km | 2.5 Hours &amp; Drive: 200 km | 9-10 Hours</strong></p>
+<p>• Begin the final day with a 6 km trek down to Ransi Village, followed by breakfast.</p>
+<p>• Board the vehicle for the return drive to Rishikesh, sharing stories, music, and memories along the way.</p>
+<p>• Reach Rishikesh by evening where the journey concludes with lifelong Himalayan memories.</p>`,
+  },
+];
+
+const MADHYAMAHESHWAR_INCLUSIONS = [
+  "Accommodation (Guest house, Home stay, Camping)",
+  "Meals while on trek (Veg)",
+  "Trek equipment: Sleeping bag, mattress, tent, kitchen & dining tent, toilet tent, utensils",
+  "All necessary permits and entry fees",
+  "First aid medical kits",
+  "Mountaineering qualified & professional Trek Leader, guide and support staff",
+  "Transport from Rishikesh to Rishikesh",
+];
+
+const MADHYAMAHESHWAR_EXCLUSIONS = [
+  "Any kind of personal expenses",
+  "Food during the transit",
+  "Insurance",
+  "Any kind of emergency evacuation charges",
+  "Mules or porter to carry personal luggage",
+  "Anything not specifically mentioned under inclusions",
+];
+
+const MADHYAMAHESHWAR_ATTRIBUTES = [
+  { label: "Trek Duration", value: "4 Days / 3 Nights" },
+  { label: "Trek Distance", value: "~30-35 km total (round trip)" },
+  { label: "Max Altitude", value: "11,500 ft (3,505 m)" },
+  { label: "Difficulty Level", value: "Easy to Moderate" },
+  { label: "Best For", value: "Beginners as well as experienced trekkers" },
+  { label: "Base Village", value: "Ransi Village (Nearest city: Ukhimath)" },
+  { label: "Region", value: "Garhwal Himalayas, Rudraprayag District, Uttarakhand" },
+  { label: "Pickup & Drop", value: "Rishikesh" },
+  { label: "Best Time to Visit", value: "May to June (pre-monsoon) & September to November (post-monsoon)" },
+];
+
+const MADHYAMAHESHWAR_FAQS = [
+  {
+    q: "What is the best time to visit Madhyamaheshwar Yatra?",
+    a: "The best time to visit is May to June (pre-monsoon) and September to November (post-monsoon) for pleasant weather and clear views of the Chaukhamba range.",
+  },
+  {
+    q: "What is the booking and payment process?",
+    a: "To confirm your registration, pay at least 30% of the trek fee as an advance via UPI, Cash, or Online bank transfer, and share the payment details via email or WhatsApp. The remaining balance is due 6 days prior to the trip.",
+  },
+  {
+    q: "What is the cancellation policy?",
+    a: "30 days before start date: 50% cancellation fee. 15-30 days before start date: 75% cancellation fee. Within 0-15 days before start date: 100% cancellation fee. No refund applies for natural calamities or unforeseen weather/government restrictions.",
+  },
+  {
+    q: "Is Madhyamaheshwar Trek suitable for beginners?",
+    a: "Yes, it is graded Easy to Moderate and is suitable for beginners as well as experienced trekkers with basic physical fitness.",
+  },
+];
+
+const MADHYAMAHESHWAR_GALLERY = [
+  "/madhyamaheshwar_card.jpg",
+  "/madhyamaheshwar_banner.jpg",
+  "/madhyamaheshwar_gallery_1.jpg",
+  "/madhyamaheshwar_gallery_2.jpg",
+];
+
 const VALLEY_OF_FLOWERS_ITINERARY = [
   {
     day: 1,
@@ -1095,6 +1199,8 @@ function TrekDetails() {
         ? PANCHACHULI_TREK
         : slug === "rudranath-yatra-trek" || slug === "rudranath-yatra" || slug?.toLowerCase().includes("rudranath")
         ? RUDRANATH_TREK
+        : slug === "madhyamaheshwar-yatra-trek" || slug?.toLowerCase().includes("madhyamaheshwar")
+        ? MADHYAMAHESHWAR_TREK
         : slug === "valley-of-flowers-trek" || slug === "valley-of-flowers" || slug?.toLowerCase().includes("flowers")
         ? VALLEY_OF_FLOWERS_TREK
         : slug === "adi-kailash-om-parvat-yatra" || slug?.toLowerCase().includes("adi-kailash") || slug?.toLowerCase().includes("om-parvat")
@@ -1159,6 +1265,13 @@ function TrekDetails() {
     slug === "rudranath-yatra" ||
     slug?.toLowerCase().includes("rudranath");
 
+  const isMadhyamaheshwar =
+    c?.slug === "madhyamaheshwar-yatra-trek" ||
+    c?.id === "madhyamaheshwar" ||
+    c?.title?.toLowerCase().includes("madhyamaheshwar") ||
+    slug === "madhyamaheshwar-yatra-trek" ||
+    slug?.toLowerCase().includes("madhyamaheshwar");
+
   const isValleyOfFlowers =
     c?.slug === "valley-of-flowers-trek" ||
     c?.slug === "valley-of-flowers" ||
@@ -1209,6 +1322,8 @@ function TrekDetails() {
         setTrekEvent(PANCHACHULI_TREK);
       } else if (slug === "rudranath-yatra-trek" || slug === "rudranath-yatra" || slug?.toLowerCase().includes("rudranath")) {
         setTrekEvent(RUDRANATH_TREK);
+      } else if (slug === "madhyamaheshwar-yatra-trek" || slug?.toLowerCase().includes("madhyamaheshwar")) {
+        setTrekEvent(MADHYAMAHESHWAR_TREK);
       } else if (slug === "valley-of-flowers-trek" || slug === "valley-of-flowers" || slug?.toLowerCase().includes("flowers")) {
         setTrekEvent(VALLEY_OF_FLOWERS_TREK);
       } else if (slug === "adi-kailash-om-parvat-yatra" || slug?.toLowerCase().includes("adi-kailash") || slug?.toLowerCase().includes("om-parvat")) {
@@ -1241,6 +1356,8 @@ function TrekDetails() {
                   ? "/panchachuli_card.jpg"
                   : found.slug === "rudranath-yatra-trek" || found.slug === "rudranath-yatra"
                   ? "/rudranath_card.jpg"
+                  : found.slug === "madhyamaheshwar-yatra-trek"
+                  ? "/madhyamaheshwar_card.jpg"
                   : found.slug === "valley-of-flowers-trek" || found.slug === "valley-of-flowers"
                   ? "/valley_of_flowers_card.jpg"
                   : found.slug === "adi-kailash-om-parvat-yatra"
@@ -1265,6 +1382,8 @@ function TrekDetails() {
                   ? "/panchachuli_banner.jpg"
                   : found.slug === "rudranath-yatra-trek" || found.slug === "rudranath-yatra"
                   ? "/rudranath_banner.jpg"
+                  : found.slug === "madhyamaheshwar-yatra-trek"
+                  ? "/madhyamaheshwar_banner.jpg"
                   : found.slug === "valley-of-flowers-trek" || found.slug === "valley-of-flowers"
                   ? "/valley_of_flowers_banner.jpg"
                   : found.slug === "adi-kailash-om-parvat-yatra"
@@ -1315,6 +1434,11 @@ function TrekDetails() {
     }
     if (isRudranath) {
       v(RUDRANATH_ITINERARY);
+      w(!1);
+      return;
+    }
+    if (isMadhyamaheshwar) {
+      v(MADHYAMAHESHWAR_ITINERARY);
       w(!1);
       return;
     }
@@ -1386,6 +1510,12 @@ function TrekDetails() {
     if (isRudranath) {
       C(RUDRANATH_INCLUSIONS);
       j(RUDRANATH_EXCLUSIONS);
+      P(!1);
+      return;
+    }
+    if (isMadhyamaheshwar) {
+      C(MADHYAMAHESHWAR_INCLUSIONS);
+      j(MADHYAMAHESHWAR_EXCLUSIONS);
       P(!1);
       return;
     }
@@ -1461,6 +1591,11 @@ function TrekDetails() {
       Z(!1);
       return;
     }
+    if (isMadhyamaheshwar) {
+      U(MADHYAMAHESHWAR_ATTRIBUTES);
+      Z(!1);
+      return;
+    }
     if (isValleyOfFlowers) {
       U(VALLEY_OF_FLOWERS_ATTRIBUTES);
       Z(!1);
@@ -1531,6 +1666,8 @@ function TrekDetails() {
     ? PANCHACHULI_FAQS
     : isRudranath
     ? RUDRANATH_FAQS
+    : isMadhyamaheshwar
+    ? MADHYAMAHESHWAR_FAQS
     : isValleyOfFlowers
     ? VALLEY_OF_FLOWERS_FAQS
     : isAdiKailash
@@ -2100,6 +2237,8 @@ function TrekDetails() {
                     ? PANCHACHULI_GALLERY
                     : isRudranath
                     ? RUDRANATH_GALLERY
+                    : isMadhyamaheshwar
+                    ? MADHYAMAHESHWAR_GALLERY
                     : isValleyOfFlowers
                     ? VALLEY_OF_FLOWERS_GALLERY
                     : isAdiKailash

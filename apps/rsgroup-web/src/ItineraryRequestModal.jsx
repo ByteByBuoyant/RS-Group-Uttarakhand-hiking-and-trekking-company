@@ -65,6 +65,10 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           e === "rudranath-yatra-trek" ||
           e === "rudranath-yatra" ||
           (typeof e === "string" && e.includes("rudranath"));
+        const isMadhyamaheshwar =
+          e === "madhyamaheshwar" ||
+          e === "madhyamaheshwar-yatra-trek" ||
+          (typeof e === "string" && e.includes("madhyamaheshwar"));
 
         const isValleyOfFlowers =
           e === "valley-of-flowers" ||
@@ -85,6 +89,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "/panch_kedar_itinerary.pdf"
           : isValleyOfFlowers
           ? "/valley_of_flowers_itinerary.pdf"
+          : isMadhyamaheshwar
+          ? "/madhyamaheshwar_itinerary.pdf"
           : isRudranath
           ? "/rudranath_itinerary.pdf"
           : isPanchachuli
@@ -98,6 +104,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "Panch_Kedar_Yatra_Itinerary_RS_Group.pdf"
           : isValleyOfFlowers
           ? "Valley_of_Flowers_Hemkund_Sahib_Itinerary_RS_Group.pdf"
+          : isMadhyamaheshwar
+          ? "Madhyamaheshwar_Yatra_Itinerary_RS_Group.pdf"
           : isRudranath
           ? "Rudranath_Yatra_Itinerary_RS_Group.pdf"
           : isPanchachuli
@@ -134,6 +142,10 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           e === "rudranath-yatra-trek" ||
           e === "rudranath-yatra" ||
           (typeof e === "string" && e.includes("rudranath"));
+        const isMadhyamaheshwar =
+          e === "madhyamaheshwar" ||
+          e === "madhyamaheshwar-yatra-trek" ||
+          (typeof e === "string" && e.includes("madhyamaheshwar"));
         const isValleyOfFlowers =
           e === "valley-of-flowers" ||
           e === "valley-of-flowers-trek" ||
@@ -153,6 +165,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "/panch_kedar_itinerary.pdf"
           : isValleyOfFlowers
           ? "/valley_of_flowers_itinerary.pdf"
+          : isMadhyamaheshwar
+          ? "/madhyamaheshwar_itinerary.pdf"
           : isRudranath
           ? "/rudranath_itinerary.pdf"
           : isPanchachuli
@@ -166,6 +180,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "Panch_Kedar_Yatra_Itinerary_RS_Group.pdf"
           : isValleyOfFlowers
           ? "Valley_of_Flowers_Hemkund_Sahib_Itinerary_RS_Group.pdf"
+          : isMadhyamaheshwar
+          ? "Madhyamaheshwar_Yatra_Itinerary_RS_Group.pdf"
           : isRudranath
           ? "Rudranath_Yatra_Itinerary_RS_Group.pdf"
           : isPanchachuli
