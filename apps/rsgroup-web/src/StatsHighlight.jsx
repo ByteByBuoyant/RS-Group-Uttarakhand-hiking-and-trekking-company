@@ -6,6 +6,7 @@ import {
   HandHeart,
   Earth,
   Users,
+  ShieldCheck,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -51,8 +52,8 @@ const PLe = [
     logo: "/partner_run2live.webp",
   },
   {
-    name: "Uttarakhand Tourism",
-    logo: "/partner_uttarakhand_tourism.png",
+    name: "Brijwasi Enterprises",
+    logo: "/partner_brijwasi_enterprises.png",
   },
   {
     name: "Bikes Station Haldwani",
@@ -61,6 +62,17 @@ const PLe = [
   {
     name: "Bhartiya Shaheed Sainik Vidyalaya, Nainital",
     logo: "/partner_bssv_nainital.png",
+  },
+];
+
+const AFFILIATED_LIST = [
+  {
+    name: "Uttarakhand Tourism",
+    logo: "/partner_uttarakhand_tourism.png",
+  },
+  {
+    name: "Ministry of MSME, Govt. of India",
+    logo: "/affiliated_msme.png",
   },
 ];
 
@@ -198,6 +210,46 @@ function StatsHighlight() {
                 </div>
               ))}
             </motion.div>
+          </div>
+        </div>
+
+        {/* Affiliated By */}
+        <div className="text-center mb-20">
+          <motion.h3
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-2xl font-display font-semibold text-[#2b241d] mb-10 flex justify-center items-center gap-3"
+          >
+            <ShieldCheck className="w-6 h-6 text-[#f25b23]" />
+            Affiliated By
+          </motion.h3>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center justify-center max-w-2xl mx-auto">
+            {AFFILIATED_LIST.map((item, idx) => (
+              <motion.div
+                key={item.name}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: idx * 0.1 }}
+                whileHover={{
+                  scale: 1.05,
+                  y: -5,
+                  boxShadow: "0 10px 25px rgba(43, 36, 29, 0.12)",
+                  borderColor: "rgba(181, 118, 63, 0.25)",
+                }}
+                className="bg-white rounded-2xl border border-[#2b241d]/12 p-5 sm:p-6 flex items-center justify-center transition-all duration-300 aspect-[16/9]"
+              >
+                <img
+                  src={item.logo}
+                  alt={item.name}
+                  loading="lazy"
+                  decoding="async"
+                  className="max-h-20 w-auto object-contain transition-all duration-300"
+                />
+              </motion.div>
+            ))}
           </div>
         </div>
 
