@@ -20,6 +20,7 @@ import fetchTreks, {
   PANCHACHULI_TREK,
   RUDRANATH_TREK,
   MADHYAMAHESHWAR_TREK,
+  DHAKURI_TREK,
   VALLEY_OF_FLOWERS_TREK,
   ADI_KAILASH_TREK,
   PANCH_KEDAR_TREK,
@@ -805,6 +806,108 @@ const MADHYAMAHESHWAR_GALLERY = [
   "/madhyamaheshwar_gallery_2.jpg",
 ];
 
+const DHAKURI_ITINERARY = [
+  {
+    day: 1,
+    title: "KATHGODAM TO KHATI",
+    altitude: "Khati Village",
+    details: `<p><strong>Drive: 215 km | 8-9 Hours</strong></p>
+<p>• Depart from Kathgodam and drive through the Kumaon foothills towards Kainchi Dham.</p>
+<p>• Visit the temple for darshan and a short break (stop duration depends on crowd).</p>
+<p>• Continue towards Khati via Bageshwar, passing terraced fields, pine-covered slopes, and river valleys.</p>
+<p>• Arrive in Khati, check in to the accommodation, and attend a trek briefing session.</p>
+<p>• Enjoy dinner and rest overnight before the next day's walk.</p>`,
+  },
+  {
+    day: 2,
+    title: "KHATI VILLAGE TOUR & TREK TO DHAKURI",
+    altitude: "Dhakuri Meadow",
+    details: `<p><strong>Trek: 4-6 km</strong></p>
+<p>• After breakfast, explore Khati village and learn about its traditional mountain way of life.</p>
+<p>• Begin the walk from Khati towards Dhakuri along the established village and mountain trail.</p>
+<p>• Pass through terraced fields, small settlements, and forested slopes of oak, rhododendron, and pine.</p>
+<p>• Near Dhakuri, the landscape opens into a broad meadow and ridge area with Himalayan views on clear days.</p>
+<p>• Reach Dhakuri, settle into camp or local accommodation, and enjoy dinner after the trek.</p>`,
+  },
+  {
+    day: 3,
+    title: "DHAKURI TO CHILTA MATA MANDIR & BACK TO BAGESHWAR",
+    altitude: "~3,000 m / 9,842 ft at Chilta Top",
+    details: `<p><strong>Trek: 6-8 km &amp; Drive: 55 km | 2 Hours</strong></p>
+<p>• Have an early breakfast and begin the walk from Dhakuri towards Chilta Mata Mandir (Maa Bhagwati Temple).</p>
+<p>• Climb to the viewpoint above (~9,842 ft) to spot Pindari and Sunderdhunga valleys and panoramic peaks on clear days.</p>
+<p>• Return along the trail to the road point and drive to Bageshwar to check in to pre-booked accommodation.</p>
+<p>• In the evening, attend the Bageshwar Ganga Aarti (subject to local schedule).</p>
+<p>• Dinner and overnight stay in Bageshwar.</p>`,
+  },
+  {
+    day: 4,
+    title: "BAGESHWAR TO KATHGODAM",
+    altitude: "Drive back to Kathgodam",
+    details: `<p><strong>Drive: 160 km | 5-6 Hours</strong></p>
+<p>• Have breakfast before departing from Bageshwar towards Kathgodam.</p>
+<p>• Travel through scenic Kumaon mountain roads with comfort and refreshment/lunch breaks en route.</p>
+<p>• Arrive in Kathgodam and conclude the tour.</p>`,
+  },
+];
+
+const DHAKURI_INCLUSIONS = [
+  "Accommodation (Guest house, Home stay, Camping)",
+  "Meals while on trek (Veg)",
+  "Trek equipment: Sleeping bag, mattress, tent, kitchen & dining tent, toilet tent, utensils",
+  "All necessary permits and entry fees",
+  "First aid medical kits",
+  "Mountaineering qualified & professional Trek Leader, guide and support staff",
+  "Transport from Kathgodam to Kathgodam",
+];
+
+const DHAKURI_EXCLUSIONS = [
+  "Any kind of personal expenses",
+  "Food during the transit",
+  "Insurance",
+  "Any kind of emergency evacuation charges",
+  "Mules or porter to carry personal luggage",
+  "Anything not specifically mentioned under inclusions",
+];
+
+const DHAKURI_ATTRIBUTES = [
+  { label: "Trek Duration", value: "4 Days / 3 Nights" },
+  { label: "Trek Distance", value: "~10-14 km total (round trip)" },
+  { label: "Max Altitude", value: "~9,842 ft (3,000 m) at Chilta Top" },
+  { label: "Difficulty Level", value: "Easy to Moderate" },
+  { label: "Best For", value: "Beginners as well as experienced trekkers" },
+  { label: "Base Village", value: "Khati Village" },
+  { label: "Region", value: "Bageshwar District, Kumaon Himalayas, Uttarakhand" },
+  { label: "Pickup & Drop", value: "Kathgodam (Nearest cities: Bageshwar / Haldwani)" },
+  { label: "Best Time to Visit", value: "December to March (Snow Lovers) & April to June (Pleasant Weather)" },
+];
+
+const DHAKURI_FAQS = [
+  {
+    q: "When is the best time to do the Dhakuri Trek?",
+    a: "December to March is best for snow lovers, while April to June offers pleasant weather and blooming rhododendrons. It is also scenic during autumn.",
+  },
+  {
+    q: "What is the booking and payment process?",
+    a: "To confirm your registration, pay at least 30% of the trek fee as an advance via UPI, Cash, or Online bank transfer, and share the payment details via email or WhatsApp. The remaining balance is due 6 days prior to the trip.",
+  },
+  {
+    q: "What is the cancellation policy?",
+    a: "30 days before start date: 50% cancellation fee. 15-30 days before start date: 75% cancellation fee. Within 0-15 days before start date: 100% cancellation fee. No refund applies for natural calamities or unforeseen weather/government restrictions.",
+  },
+  {
+    q: "Is Dhakuri Trek suitable for beginners?",
+    a: "Yes! Graded Easy to Moderate with ~10-14 km total trekking distance, Dhakuri Trek is ideal for beginners as well as experienced trekkers.",
+  },
+];
+
+const DHAKURI_GALLERY = [
+  "/dhakuri_card.jpg",
+  "/dhakuri_banner.jpg",
+  "/dhakuri_gallery_1.jpg",
+  "/dhakuri_gallery_2.jpg",
+];
+
 const VALLEY_OF_FLOWERS_ITINERARY = [
   {
     day: 1,
@@ -1201,6 +1304,8 @@ function TrekDetails() {
         ? RUDRANATH_TREK
         : slug === "madhyamaheshwar-yatra-trek" || slug?.toLowerCase().includes("madhyamaheshwar")
         ? MADHYAMAHESHWAR_TREK
+        : slug === "dhakuri-trek" || slug?.toLowerCase().includes("dhakuri")
+        ? DHAKURI_TREK
         : slug === "valley-of-flowers-trek" || slug === "valley-of-flowers" || slug?.toLowerCase().includes("flowers")
         ? VALLEY_OF_FLOWERS_TREK
         : slug === "adi-kailash-om-parvat-yatra" || slug?.toLowerCase().includes("adi-kailash") || slug?.toLowerCase().includes("om-parvat")
@@ -1272,6 +1377,13 @@ function TrekDetails() {
     slug === "madhyamaheshwar-yatra-trek" ||
     slug?.toLowerCase().includes("madhyamaheshwar");
 
+  const isDhakuri =
+    c?.slug === "dhakuri-trek" ||
+    c?.id === "dhakuri" ||
+    c?.title?.toLowerCase().includes("dhakuri") ||
+    slug === "dhakuri-trek" ||
+    slug?.toLowerCase().includes("dhakuri");
+
   const isValleyOfFlowers =
     c?.slug === "valley-of-flowers-trek" ||
     c?.slug === "valley-of-flowers" ||
@@ -1324,6 +1436,8 @@ function TrekDetails() {
         setTrekEvent(RUDRANATH_TREK);
       } else if (slug === "madhyamaheshwar-yatra-trek" || slug?.toLowerCase().includes("madhyamaheshwar")) {
         setTrekEvent(MADHYAMAHESHWAR_TREK);
+      } else if (slug === "dhakuri-trek" || slug?.toLowerCase().includes("dhakuri")) {
+        setTrekEvent(DHAKURI_TREK);
       } else if (slug === "valley-of-flowers-trek" || slug === "valley-of-flowers" || slug?.toLowerCase().includes("flowers")) {
         setTrekEvent(VALLEY_OF_FLOWERS_TREK);
       } else if (slug === "adi-kailash-om-parvat-yatra" || slug?.toLowerCase().includes("adi-kailash") || slug?.toLowerCase().includes("om-parvat")) {
@@ -1358,6 +1472,8 @@ function TrekDetails() {
                   ? "/rudranath_card.jpg"
                   : found.slug === "madhyamaheshwar-yatra-trek"
                   ? "/madhyamaheshwar_card.jpg"
+                  : found.slug === "dhakuri-trek"
+                  ? "/dhakuri_card.jpg"
                   : found.slug === "valley-of-flowers-trek" || found.slug === "valley-of-flowers"
                   ? "/valley_of_flowers_card.jpg"
                   : found.slug === "adi-kailash-om-parvat-yatra"
@@ -1384,6 +1500,8 @@ function TrekDetails() {
                   ? "/rudranath_banner.jpg"
                   : found.slug === "madhyamaheshwar-yatra-trek"
                   ? "/madhyamaheshwar_banner.jpg"
+                  : found.slug === "dhakuri-trek"
+                  ? "/dhakuri_banner.jpg"
                   : found.slug === "valley-of-flowers-trek" || found.slug === "valley-of-flowers"
                   ? "/valley_of_flowers_banner.jpg"
                   : found.slug === "adi-kailash-om-parvat-yatra"
@@ -1439,6 +1557,11 @@ function TrekDetails() {
     }
     if (isMadhyamaheshwar) {
       v(MADHYAMAHESHWAR_ITINERARY);
+      w(!1);
+      return;
+    }
+    if (isDhakuri) {
+      v(DHAKURI_ITINERARY);
       w(!1);
       return;
     }
@@ -1519,6 +1642,12 @@ function TrekDetails() {
       P(!1);
       return;
     }
+    if (isDhakuri) {
+      C(DHAKURI_INCLUSIONS);
+      j(DHAKURI_EXCLUSIONS);
+      P(!1);
+      return;
+    }
     if (isValleyOfFlowers) {
       C(VALLEY_OF_FLOWERS_INCLUSIONS);
       j(VALLEY_OF_FLOWERS_EXCLUSIONS);
@@ -1596,6 +1725,11 @@ function TrekDetails() {
       Z(!1);
       return;
     }
+    if (isDhakuri) {
+      U(DHAKURI_ATTRIBUTES);
+      Z(!1);
+      return;
+    }
     if (isValleyOfFlowers) {
       U(VALLEY_OF_FLOWERS_ATTRIBUTES);
       Z(!1);
@@ -1668,6 +1802,8 @@ function TrekDetails() {
     ? RUDRANATH_FAQS
     : isMadhyamaheshwar
     ? MADHYAMAHESHWAR_FAQS
+    : isDhakuri
+    ? DHAKURI_FAQS
     : isValleyOfFlowers
     ? VALLEY_OF_FLOWERS_FAQS
     : isAdiKailash
@@ -2239,6 +2375,8 @@ function TrekDetails() {
                     ? RUDRANATH_GALLERY
                     : isMadhyamaheshwar
                     ? MADHYAMAHESHWAR_GALLERY
+                    : isDhakuri
+                    ? DHAKURI_GALLERY
                     : isValleyOfFlowers
                     ? VALLEY_OF_FLOWERS_GALLERY
                     : isAdiKailash

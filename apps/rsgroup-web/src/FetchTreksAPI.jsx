@@ -281,6 +281,46 @@ export const MADHYAMAHESHWAR_TREK = {
   season: "Summer, Monsoon & Autumn (May - Jun & Sep - Nov)",
 };
 
+export const DHAKURI_TREK = {
+  id: "dhakuri",
+  category_id: 2,
+  name: "DHAKURI TREK",
+  title: "DHAKURI TREK",
+  slug: "dhakuri-trek",
+  location: "Bageshwar, Uttarakhand",
+  venue: "Khati Village, Bageshwar",
+  difficulty: "Easy to Moderate",
+  grade: "Easy to Moderate",
+  duration_days: 4,
+  duration_nights: 3,
+  days: "4 Days / 3 Nights",
+  max_altitude: 9842,
+  altitude: 9842,
+  price: "7500.00",
+  featured_image: "/dhakuri_card.jpg",
+  image: "/dhakuri_card.jpg",
+  banner_image: "/dhakuri_banner.jpg",
+  itinerary_pdf: "/dhakuri_itinerary.pdf",
+  url: "/treks/dhakuri-trek",
+  short_description: "Peaceful Kumaon Meadow, Chilta Mata Temple & Panoramic Pindari Valley Views",
+  why_choose: `<p>Escape the crowds and discover <strong>Dhakuri</strong>, a peaceful meadow tucked high in the <strong>Kumaon Himalayas</strong> of Bageshwar district, Uttarakhand.</p><p>Walk through quiet mountain landscapes to <strong>Maa Bhagwati (Chilta Mata) Temple</strong>, then climb to the viewpoint above at <strong>~9,842 ft (3,000 m)</strong>. On a clear day, spot the stunning <strong>Pindari and Sunderdhunga valleys</strong> with snow-capped Himalayan peaks stretching across the horizon.</p><p><strong>Expedition Highlights:</strong></p><p>• <strong>Khati Village Heritage:</strong> Explore the charming base village of Khati and experience traditional Kumaoni mountain life.</p><p>• <strong>Forest Trails &amp; Meadows:</strong> Trek through oak, pine, and rhododendron forests opening into the broad ridge meadows of Dhakuri.</p><p>• <strong>Chilta Mata Mandir &amp; Viewpoint:</strong> Seek darshan at Maa Bhagwati (Chilta Mata) Temple and soak in sweeping panoramic Himalayan views.</p><p>• <strong>Sacred Stops En Route:</strong> Visit Kainchi Dham on the drive from Kathgodam and witness the serene Bageshwar Ganga Aarti.</p>`,
+  is_upcoming: true,
+  is_popular: true,
+  status: 1,
+  category: {
+    id: 2,
+    name: "Winter, Summer & Autumn Trek",
+    slug: "winter",
+    sort_order: 2,
+    status: true,
+    image: "category_autumn.jpg",
+    short_description: "Peaceful Kumaon meadows, rhododendron forests & snow-capped Himalayan vistas.",
+    icon: "Mountain",
+  },
+  categories: ["winter", "summer", "autumn"],
+  season: "Winter, Summer & Autumn (Dec - Mar & Apr - Jun)",
+};
+
 export const VALLEY_OF_FLOWERS_TREK = {
   id: "valley-of-flowers",
   category_id: 3,
@@ -586,6 +626,34 @@ async function fetchTreks(t = {}) {
         },
       };
       list.push(adaptedMadhya);
+    }
+  }
+
+  // 6c. Dhakuri Trek (Winter, Summer & Autumn)
+  if (
+    !list.some(
+      (item) =>
+        item.slug === "dhakuri-trek" ||
+        item.name?.toLowerCase().includes("dhakuri")
+    )
+  ) {
+    if (!cat || cat === "all" || cat === "winter" || cat === "summer" || cat === "autumn" || isUpcoming) {
+      const adaptedDhakuri = {
+        ...DHAKURI_TREK,
+        category: {
+          ...DHAKURI_TREK.category,
+          name:
+            cat === "winter"
+              ? "Winter Trek"
+              : cat === "summer"
+              ? "Summer Trek"
+              : cat === "autumn"
+              ? "Autumn Trek"
+              : "Winter, Summer & Autumn Trek",
+          slug: cat === "winter" ? "winter" : cat === "autumn" ? "autumn" : "summer",
+        },
+      };
+      list.push(adaptedDhakuri);
     }
   }
 
