@@ -142,7 +142,7 @@ function Testimonials() {
             viewport={{ once: true }}
             className="text-[#2b241d]/85 mt-3 max-w-xl mx-auto font-medium"
           >
-            Real Google reviews & memories from trekkers who’ve explored
+            Google reviews &amp; memories from trekkers who’ve explored
             Uttarakhand with us.
           </motion.p>
 

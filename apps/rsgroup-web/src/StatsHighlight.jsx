@@ -239,14 +239,14 @@ function StatsHighlight() {
                   boxShadow: "0 10px 25px rgba(43, 36, 29, 0.12)",
                   borderColor: "rgba(181, 118, 63, 0.25)",
                 }}
-                className="bg-white rounded-2xl border border-[#2b241d]/12 p-5 sm:p-6 flex items-center justify-center transition-all duration-300 aspect-[16/9]"
+                className="bg-white rounded-2xl border border-[#2b241d]/12 p-3 sm:p-4 flex items-center justify-center transition-all duration-300 aspect-[16/9] overflow-hidden"
               >
                 <img
                   src={item.logo}
                   alt={item.name}
                   loading="lazy"
                   decoding="async"
-                  className="max-h-20 w-auto object-contain transition-all duration-300"
+                  className="w-full h-full object-contain transition-all duration-300"
                 />
               </motion.div>
             ))}
@@ -279,14 +279,14 @@ function StatsHighlight() {
                   boxShadow: "0 10px 25px rgba(43, 36, 29, 0.12)",
                   borderColor: "rgba(181, 118, 63, 0.25)",
                 }}
-                className="bg-white rounded-2xl border border-[#2b241d]/12 p-5 sm:p-6 flex items-center justify-center transition-all duration-300 aspect-[16/9]"
+                className="bg-white rounded-2xl border border-[#2b241d]/12 p-2.5 sm:p-3 flex items-center justify-center transition-all duration-300 aspect-[16/9] overflow-hidden"
               >
                 <img
                   src={t.logo}
                   alt={t.name}
                   loading="lazy"
                   decoding="async"
-                  className="max-h-20 w-auto object-contain transition-all duration-300"
+                  className="w-full h-full object-contain transition-all duration-300"
                 />
               </motion.div>
             ))}
