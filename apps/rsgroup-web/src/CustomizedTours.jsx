@@ -73,7 +73,7 @@ export const FEATURED_TOURS = [
     subtitle: "Sacred Five Shrines of Lord Shiva",
     duration: "12 Days / 11 Nights (Customizable)",
     region: "Kedarnath, Madhyamaheshwar, Tungnath, Rudranath & Kalpeshwar",
-    image: "/panch_kedar_card.jpg",
+    image: "/panch_kedar_collage.jpg",
     short_description:
       "A spiritual journey through the five sacred Kedar temples.",
     detailUrl: "/treks/panch-kedar-yatra",
