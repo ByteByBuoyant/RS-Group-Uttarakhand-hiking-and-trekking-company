@@ -265,12 +265,18 @@ const KUARI_PASS_FAQS = [
 ];
 
 const KUARI_PASS_GALLERY = [
+  "/gallery_1.webp",
+  "/gallery_2.webp",
+  "/gallery_3.webp",
+  "/gallery_4.webp",
+  "/gallery_5.webp",
+  "/gallery_6.webp",
+  "/gallery_7.webp",
+  "/gallery_8.webp",
   "/kuari_pass_card.jpg",
-  "/kuari_pass_banner.jpg",
   "/kuari_pass_gallery_1.jpg",
   "/kuari_pass_gallery_2.jpg",
   "/kuari_pass_gallery_3.jpg",
-  "/kuari_pass_gallery_4.jpg",
 ];
 
 const BRAHMATAL_ITINERARY = [
