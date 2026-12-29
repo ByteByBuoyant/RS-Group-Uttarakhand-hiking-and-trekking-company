@@ -52,6 +52,10 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           phone: n.phone,
         }).catch((err) => console.log("Backend notification:", err));
 
+        const isKuariPass =
+          e === "kuari-pass" ||
+          e === "kuari-pass-trek" ||
+          (typeof e === "string" && e.includes("kuari"));
         const isNiti =
           e === "niti-valley" ||
           e === "niti-valley-timmersain-mahadev" ||
@@ -93,6 +97,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "/panch_kedar_itinerary.pdf"
           : isValleyOfFlowers
           ? "/valley_of_flowers_itinerary.pdf"
+          : isKuariPass
+          ? "/kuari_pass_itinerary.pdf"
           : isDhakuri
           ? "/dhakuri_itinerary.pdf"
           : isMadhyamaheshwar
@@ -110,6 +116,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "Panch_Kedar_Yatra_Itinerary_RS_Group.pdf"
           : isValleyOfFlowers
           ? "Valley_of_Flowers_Hemkund_Sahib_Itinerary_RS_Group.pdf"
+          : isKuariPass
+          ? "Kuari_Pass_Trek_Itinerary_RS_Group.pdf"
           : isDhakuri
           ? "Dhakuri_Trek_Itinerary_RS_Group.pdf"
           : isMadhyamaheshwar
@@ -137,6 +145,10 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
         });
         t();
       } catch {
+        const isKuariPass =
+          e === "kuari-pass" ||
+          e === "kuari-pass-trek" ||
+          (typeof e === "string" && e.includes("kuari"));
         const isNiti =
           e === "niti-valley" ||
           e === "niti-valley-timmersain-mahadev" ||
@@ -177,6 +189,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "/panch_kedar_itinerary.pdf"
           : isValleyOfFlowers
           ? "/valley_of_flowers_itinerary.pdf"
+          : isKuariPass
+          ? "/kuari_pass_itinerary.pdf"
           : isDhakuri
           ? "/dhakuri_itinerary.pdf"
           : isMadhyamaheshwar
@@ -194,6 +208,8 @@ function ItineraryRequestModal({ onClose: t, trekId: e }) {
           ? "Panch_Kedar_Yatra_Itinerary_RS_Group.pdf"
           : isValleyOfFlowers
           ? "Valley_of_Flowers_Hemkund_Sahib_Itinerary_RS_Group.pdf"
+          : isKuariPass
+          ? "Kuari_Pass_Trek_Itinerary_RS_Group.pdf"
           : isDhakuri
           ? "Dhakuri_Trek_Itinerary_RS_Group.pdf"
           : isMadhyamaheshwar

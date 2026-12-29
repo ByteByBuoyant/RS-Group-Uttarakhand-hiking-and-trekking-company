@@ -178,88 +178,99 @@ const KEDARKANTHA_FAQS = [
 const KUARI_PASS_ITINERARY = [
   {
     day_number: 1,
-    title: "RISHIKESH TO JOSHIMATH (DRIVE 255 KM | 9-10 HOURS | 6,150 FT)",
+    title: "RISHIKESH TO JOSHIMATH (DRIVE 280 KM | 9-10 HOURS)",
     description:
-      "<p>Depart early morning from Rishikesh along the Badrinath National Highway. Drive alongside the holy Alaknanda River, witnessing the sacred river confluences (Panchaprayag) of Devprayag, Rudraprayag, and Karnaprayag.</p><p>Arrive in Joshimath by evening, check into your hotel, and attend the trek orientation. Overnight stay in Joshimath.</p>",
+      "<p>Start early, around 6:00-7:00 AM, so you reach Joshimath before dark. Cross the Devprayag confluence where the Bhagirathi and Alaknanda rivers meet to form the Ganga — a great photo stop.</p><p>Have breakfast around Devprayag or Srinagar, and lunch near Rudraprayag or Karnaprayag. Reach Joshimath by evening, check in at your hotel or guesthouse, have dinner, and rest.</p>",
   },
   {
     day_number: 2,
-    title: "JOSHIMATH TO DHAK & TREK TO GULLING TOP (DRIVE 12 KM | TREK 5 KM | 4-5 HOURS | 9,600 FT)",
+    title: "JOSHIMATH TO GULLING CAMPSITE (TREK 7-8 KM)",
     description:
-      "<p>Drive a short distance from Joshimath to Dhak village, the starting point of the trek. Hike along scenic mountain trails passing terraced barley fields and traditional Garhwali stone houses in Tugasi village.</p><p>Ascend gently through oak and rhododendron canopies to reach the picturesque Gulling campsite offering upfront views of Mt. Dronagiri.</p>",
+      "<p>After breakfast, drive a short distance to the trailhead and begin the trek through dense oak and rhododendron forests with stretches of open meadow.</p><p>It is a gradual climb designed to help your body adjust to altitude, offering views of Mt. Dronagiri and the Nanda Devi range. Reach Gulling campsite by afternoon for tea, snacks, and sunset views.</p>",
   },
   {
     day_number: 3,
-    title: "GULLING TOP TO KHULLARA / TALI TOP (TREK 5.5 KM | 4-5 HOURS | 11,000 FT)",
+    title: "GULLING CAMPSITE TO KHULLARA CAMPSITE (TREK 6-8 KM)",
     description:
-      "<p>Begin with a steady ascent through ancient walnut and conifer forests. As the tree line recedes, step onto expansive alpine meadows blanketed in snow or vibrant greenery depending on the season.</p><p>Camp at Khullara or Tali Top surrounded by towering snowy massifs like Hathi-Ghodi Parvat and Chaukhamba.</p>",
+      "<p>Start after breakfast. The trail climbs gradually through forest before opening into expansive alpine meadows. As you gain height, views of the Himalayan peaks become clearer.</p><p>Khullara is known for its wide meadow campsite and panoramic views. Arrive by afternoon with time to rest, explore around camp, and watch the sunset on the peaks.</p>",
   },
   {
     day_number: 4,
-    title: "KHULLARA TO KUARI PASS SUMMIT (12,516 FT) & RETURN (TREK 8 KM | 6-7 HOURS)",
+    title: "KHULLARA TO KUARI PASS & BACK TO KHULLARA (TREK 10-12 KM | 12,250 FT)",
     description:
-      "<p>Summit day on Lord Curzon's historic route. Trek across high alpine ridges to reach the Kuari Pass at 12,516 ft.</p><p>Enjoy awe-inspiring, up-close views of India's second-highest peak — Mt. Nanda Devi (7,816 m) — along with Kamet, Dronagiri, Neelkanth, and Trishul. Return to camp for celebratory dinner.</p>",
+      "<p>Summit day! Start early around 5:00-6:00 AM for clear views and to avoid afternoon clouds. The trail climbs steadily through meadows and ridgelines to Kuari Pass (12,250 ft / 3,735 m).</p><p>Enjoy a spectacular panorama of Nanda Devi, Dronagiri, Kamet, Hathi-Ghoda Parvat, Chaukhamba, Neelkanth, and Mana Peak. Spend time at the top for photos and rest, then descend back to Khullara for the night.</p>",
   },
   {
     day_number: 5,
-    title: "CAMP TO AULI VIA GORSON BUGYAL & DRIVE TO JOSHIMATH (TREK 8 KM | 5 HOURS, DRIVE 13 KM)",
+    title: "KHULLARA TO TUGASI VILLAGE & DRIVE TO JOSHIMATH (TREK 6 KM)",
     description:
-      "<p>Trek across the vast, undulating alpine bugyals of Gorson with spectacular continuous mountain vistas. Descend into the famous oak meadows and ski slopes of Auli.</p><p>From Auli, board vehicles for a short drive back to Joshimath for a comfortable hot-shower hotel stay.</p>",
+      "<p>After breakfast, descend through forest trails toward Tugasi village, passing local village life, terraced fields, and traditional Garhwali houses (steep in parts — trekking poles help).</p><p>From Tugasi, drive back to Joshimath, check into your hotel for a hot shower, and enjoy a well-earned dinner.</p>",
   },
   {
     day_number: 6,
-    title: "JOSHIMATH TO RISHIKESH (DRIVE 255 KM | 9-10 HOURS)",
+    title: "JOSHIMATH TO RISHIKESH (DRIVE 280 KM | 9-10 HOURS)",
     description:
-      "<p>After an early breakfast, board your vehicle for the picturesque return drive through the Garhwal river valleys back to Rishikesh, carrying unforgettable memories of Mt. Nanda Devi and the Kuari Pass.</p>",
+      "<p>Start early after breakfast along the scenic route back beside the Alaknanda River to reach Rishikesh by evening with lunch and comfort breaks en route.</p><p><strong>Tip:</strong> Do not book a flight or train from Rishikesh/Dehradun on the same day — keep a buffer in case of road delays.</p>",
   },
 ];
 
 const KUARI_PASS_INCLUSIONS = [
-  { item: "Accommodation (Hotel/guesthouse in Joshimath, alpine tents on trek)" },
-  { item: "All vegetarian meals, evening snacks, and hot beverages on trek" },
-  { item: "Professional Mountaineering Trek Leaders, certified guides and cook crew" },
-  { item: "High altitude gear: 4-season tents, sleeping bags, insulated mattresses" },
-  { item: "Nanda Devi National Park permits, entry fees and forest camping fees" },
-  { item: "First aid kit, oxygen cylinder, and emergency support" },
-  { item: "Transport from Rishikesh to Joshimath and return" },
+  { item: "Accommodation (Guest house, Home stay, Camping)" },
+  { item: "Meals while on trek (Veg)" },
+  { item: "Trek equipment: Sleeping bag, mattress, tent, kitchen & dining tent, toilet tent, utensils" },
+  { item: "All necessary permits and entry fees" },
+  { item: "First aid medical kits" },
+  { item: "Mountaineering qualified & professional Trek Leader, guide and support staff" },
+  { item: "Transport from Rishikesh to Rishikesh" },
 ];
 
 const KUARI_PASS_EXCLUSIONS = [
-  { item: "Meals during road travel between Rishikesh and Joshimath" },
-  { item: "Personal expenses, mule luggage offloading, or porter charges" },
-  { item: "Travel insurance and emergency evacuation expenses" },
-  { item: "Personal trekking equipment and apparel" },
-  { item: "Any expenses caused by unforeseen roadblocks or natural events" },
+  { item: "Any kind of personal expenses" },
+  { item: "Food during the transit" },
+  { item: "Insurance" },
+  { item: "Any kind of emergency evacuation charges" },
+  { item: "Mules or porter to carry personal luggage" },
+  { item: "Anything not specifically mentioned under inclusions" },
 ];
 
 const KUARI_PASS_ATTRIBUTES = [
-  { label: "Region", value: "Garhwal Himalayas, Chamoli, Uttarakhand" },
-  { label: "Base Village", value: "Joshimath / Dhak Village" },
-  { label: "Nearest City", value: "Rishikesh / Haridwar (255 km)" },
-  { label: "Highest Altitude", value: "12,516 ft (3,815 m)" },
-  { label: "Trek Distance", value: "~33 km total" },
-  { label: "Best Time to Visit", value: "November to April (Winter Snow) & May to June, Sep to Oct" },
+  { label: "Trek Duration", value: "6 Days / 5 Nights" },
+  { label: "Trek Distance", value: "~25-29 km total (round trip)" },
+  { label: "Max Altitude", value: "12,250 ft (3,735 m) at Kuari Pass" },
   { label: "Difficulty Level", value: "Easy to Moderate" },
-  { label: "Best For", value: "Spectacular front-row views of Mt. Nanda Devi & Gorson Bugyal" },
+  { label: "Best For", value: "Beginners as well as experienced trekkers" },
+  { label: "Base Village", value: "Dhak, Joshimath" },
+  { label: "Region", value: "Chamoli District, Garhwal Himalayas, Uttarakhand" },
+  { label: "Nearest City", value: "Dehradun / Rishikesh" },
+  { label: "Best Time to Visit", value: "December to February (Snow Lovers) & March to April (Pleasant Weather)" },
 ];
 
 const KUARI_PASS_FAQS = [
   {
-    q: "Why is Kuari Pass Trek famous?",
-    a: "Kuari Pass, known as Lord Curzon's Trail, is legendary for offering the closest and most dramatic panoramic views of Mt. Nanda Devi (7,816m), Kamet, Dronagiri, and Chaukhamba.",
+    q: "Why is Kuari Pass Trek called the Lord Curzon Trail?",
+    a: "It is named after Lord Curzon, the British Viceroy of India, who explored this region in the early 20th century. It offers panoramic views of Nanda Devi, Dronagiri, Kamet, Trishul, Hathi Ghoda, and Neelkanth.",
+  },
+  {
+    q: "What is the booking and payment process?",
+    a: "To confirm your registration, pay at least 30% of the trek fee as an advance via UPI, Cash, or Online bank transfer, and share the payment details via email or WhatsApp. The remaining balance is due 6 days prior to the trip.",
+  },
+  {
+    q: "What is the cancellation policy?",
+    a: "30 days before start date: 50% cancellation fee. 15-30 days before start date: 75% cancellation fee. Within 0-15 days before start date: 100% cancellation fee. No refund applies for natural calamities or unforeseen weather/government restrictions.",
   },
   {
     q: "Can a beginner do the Kuari Pass trek?",
-    a: "Yes! The gradients are gentle and gradual, making it ideal for fit beginners and enthusiasts wanting scenic Himalayan ridge traverses.",
+    a: "Yes! Graded Easy to Moderate with ~25-29 km total distance and gradual climbs, it is ideal for beginners as well as experienced trekkers.",
   },
-  {
-    q: "What is the best time to visit Kuari Pass?",
-    a: "December to March for pristine snow cover. May, June, September, and October for clear blue skies and green alpine meadows.",
-  },
-  {
-    q: "Are phone networks available on the Kuari Pass trail?",
-    a: "Jio and Airtel work reliably in Joshimath and Dhak village. Above Dhak, connectivity is intermittent.",
-  },
+];
+
+const KUARI_PASS_GALLERY = [
+  "/kuari_pass_card.jpg",
+  "/kuari_pass_banner.jpg",
+  "/kuari_pass_gallery_1.jpg",
+  "/kuari_pass_gallery_2.jpg",
+  "/kuari_pass_gallery_3.jpg",
+  "/kuari_pass_gallery_4.jpg",
 ];
 
 const BRAHMATAL_ITINERARY = [
@@ -1461,7 +1472,7 @@ function TrekDetails() {
                 found.slug === "kedarkantha-trek" || found.id === "kedarkantha"
                   ? "/about_kedarkantha.webp"
                   : found.slug === "kuari-pass-trek" || found.id === "kuari-pass"
-                  ? "/kuari_pass_card.webp"
+                  ? "/kuari_pass_card.jpg"
                   : found.slug === "brahmatal-winter-trek"
                   ? "/brahmatal_card.jpg"
                   : found.slug === "niti-valley-timmersain-mahadev"
@@ -1489,7 +1500,7 @@ function TrekDetails() {
                 found.slug === "kedarkantha-trek" || found.id === "kedarkantha"
                   ? "/about_kedarkantha.webp"
                   : found.slug === "kuari-pass-trek" || found.id === "kuari-pass"
-                  ? "/kuari_pass_card.webp"
+                  ? "/kuari_pass_banner.jpg"
                   : found.slug === "brahmatal-winter-trek"
                   ? "/brahmatal_banner.jpg"
                   : found.slug === "niti-valley-timmersain-mahadev"
@@ -2365,7 +2376,9 @@ function TrekDetails() {
               }
               {
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                  {(isBrahmatal
+                  {(isKuariPass
+                    ? KUARI_PASS_GALLERY
+                    : isBrahmatal
                     ? BRAHMATAL_GALLERY
                     : isNiti
                     ? NITI_VALLEY_GALLERY
