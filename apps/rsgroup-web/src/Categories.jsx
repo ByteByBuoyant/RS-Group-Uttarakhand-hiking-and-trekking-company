@@ -77,13 +77,13 @@ function Categories() {
   const ImgTag = shouldReduceMotion ? "img" : motion.img;
 
   return (
-    <div className="relative w-full min-h-[85dvh] md:h-[90dvh] flex flex-col justify-start md:justify-center items-center text-center bg-[#f4ede1] overflow-hidden px-4 sm:px-6 pt-28 sm:pt-32 md:pt-32 pb-16 sm:pb-20 select-none">
+    <div className="relative w-full min-h-[64dvh] md:min-h-[72dvh] flex flex-col justify-center items-center text-center bg-[#f4ede1] overflow-hidden px-4 sm:px-6 pt-28 sm:pt-32 md:pt-36 pb-28 sm:pb-36 md:pb-44 select-none">
       {/* Ambient glow washes */}
       <div className="absolute top-[-20%] left-1/2 -translate-x-1/2 w-[80%] h-[60%] bg-gradient-to-b from-[#f25b23]/10 to-transparent rounded-full blur-3xl pointer-events-none z-10" />
       <div className="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-gradient-to-b from-[#f25b23]/5 to-transparent rounded-full blur-3xl pointer-events-none z-10" />
 
       {/* Pinned Bottom Adventure Landscape */}
-      <div className="absolute bottom-0 left-0 right-0 h-[55vh] pointer-events-none overflow-hidden select-none z-0">
+      <div className="absolute bottom-0 left-0 right-0 h-[44vh] sm:h-[48vh] pointer-events-none overflow-hidden select-none z-0">
         <ImgTag
           src="/rove.webp"
           alt="Adventure Landscape"
@@ -128,7 +128,7 @@ function Categories() {
         {/* Description Subline */}
         <ParagraphTag
           style={{ textWrap: "balance" }}
-          className="w-full max-w-xl text-sm sm:text-lg md:text-xl text-[#2b241d] mb-7 sm:mb-10 leading-relaxed font-semibold px-2 sm:px-0"
+          className="w-full max-w-2xl text-sm sm:text-lg md:text-xl text-[#2b241d] leading-relaxed font-semibold px-2 sm:px-0"
           {...(!shouldReduceMotion && {
             initial: { opacity: 0, y: 15 },
             animate: { opacity: 1, y: 0 },
@@ -137,41 +137,6 @@ function Categories() {
         >
           Tell us where you're headed and what you love — get a trip built just for you.
         </ParagraphTag>
-
-        {/* Prompt Input Card */}
-        <DivTag
-          className="w-full max-w-[680px] min-w-0 bg-white/62 backdrop-blur-xl border border-white/50 rounded-[18px] sm:rounded-[22px] shadow-2xl shadow-[rgba(43,36,29,0.15)] p-2 pl-3.5 sm:p-3.5 sm:pl-7 flex items-center gap-2 sm:gap-5 mb-5 sm:mb-6 overflow-hidden"
-          {...(!shouldReduceMotion && {
-            initial: { opacity: 0, y: 20, filter: "blur(8px)" },
-            animate: { opacity: 1, y: 0, filter: "blur(0)" },
-            transition: { delay: 0.4, duration: 0.8 }
-          })}
-        >
-          <div className="flex-1 text-left min-w-0 flex items-center">
-            <span
-              className={`block text-xs sm:text-base font-normal truncate w-full ${
-                typedText === "" ? "text-[#6f6357]/60" : "text-[#2b241d]"
-              }`}
-            >
-              {typedText || "\u00A0"}
-            </span>
-            {!shouldReduceMotion && (
-              <span className="inline-block w-[2px] h-[19px] bg-[#f25b23] ml-1 animate-pulse shrink-0" />
-            )}
-          </div>
-
-          {/* Action CTA */}
-          <button
-            onClick={() => navigate("/alltreks")}
-            className="group bg-[#2b241d] hover:bg-[#f25b23] text-[#f4ede1] font-semibold text-xs sm:text-base whitespace-nowrap px-3.5 py-2.5 sm:px-6 sm:py-3.5 rounded-[12px] sm:rounded-[16px] flex items-center justify-center gap-1.5 sm:gap-2.5 shrink-0 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg shadow-[rgba(43,36,29,0.15)] sm:w-[220px]"
-          >
-            Plan my trip
-            <ArrowRight
-              size={14}
-              className="transition-transform duration-200 group-hover:translate-x-0.5 shrink-0"
-            />
-          </button>
-        </DivTag>
       </div>
     </div>
   );

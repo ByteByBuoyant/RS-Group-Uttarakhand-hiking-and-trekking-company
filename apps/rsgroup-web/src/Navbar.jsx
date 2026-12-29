@@ -68,10 +68,10 @@ function Navbar() {
   };
 
   return (
-    <header className="fixed top-0 left-0 w-full Division-container z-50 flex items-center justify-between gap-2 px-3.5 py-2 md:px-6 md:py-3">
+    <header className="fixed top-0 left-0 w-full Division-container z-50 flex items-center justify-between gap-2 md:gap-4 px-3.5 py-2 md:px-5 lg:px-6 md:py-2.5">
       <div
         onClick={() => t("/")}
-        className="flex items-center gap-2.5 sm:gap-3 cursor-pointer select-none min-w-0"
+        className="flex items-center gap-2 sm:gap-2.5 md:gap-3 cursor-pointer select-none min-w-0 md:shrink-0"
       >
         <img
           src="/logoExtraLarge.jpg"
@@ -80,30 +80,30 @@ function Navbar() {
           height="80"
           fetchPriority="high"
           decoding="sync"
-          className="h-12 sm:h-14 md:h-20 w-auto shrink-0 object-contain rounded-lg shadow-lg border border-white/20"
+          className="h-12 sm:h-14 md:h-14 xl:h-16 w-auto shrink-0 object-contain rounded-lg shadow-lg border border-white/20"
         />
-        <div className="leading-tight min-w-0">
-          <div className="text-white font-display font-bold text-[15px] sm:text-lg md:text-xl tracking-wide select-none drop-shadow truncate">
+        <div className="leading-tight min-w-0 md:shrink-0">
+          <div className="text-white font-display font-bold text-[15px] sm:text-lg md:text-[17px] xl:text-xl tracking-wide select-none drop-shadow whitespace-nowrap truncate md:overflow-visible md:text-clip">
             RS Group Uttarakhand
           </div>
-          <div className="text-white text-[11px] sm:text-xs md:text-sm mt-0.5 font-semibold tracking-wide sm:tracking-wider select-none drop-shadow-sm truncate">
+          <div className="text-white text-[11px] sm:text-xs md:text-[11px] xl:text-[13px] mt-0.5 font-semibold tracking-wide select-none drop-shadow-sm whitespace-nowrap truncate md:overflow-visible md:text-clip">
             Your Trusted Path To Adventure
           </div>
         </div>
       </div>
 
-      <div className="hidden md:flex items-center gap-10">
-        <div className="relative">
+      <div className="hidden md:flex items-center justify-end gap-3 lg:gap-5 xl:gap-7 flex-1 min-w-0">
+        <div className="relative flex-1 max-w-[180px] lg:max-w-[230px] xl:max-w-[290px] min-w-[120px]">
           <input
             type="text"
             onKeyDown={handleSearchKeyPress}
             placeholder="Search treks..."
-            className="w-80 px-5 py-2.5 text-base font-medium text-white border border-white/35 rounded-full bg-white/10 placeholder-white/80 focus:outline-none focus:ring-1 focus:ring-white focus:w-[350px] transition-all duration-300"
+            className="w-full pl-4 pr-9 py-2 text-sm xl:text-[15px] font-medium text-white border border-white/35 rounded-full bg-white/10 placeholder-white/80 focus:outline-none focus:ring-1 focus:ring-white transition-all duration-300"
           />
-          <Search className="absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-white/80 pointer-events-none" />
+          <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/80 pointer-events-none" />
         </div>
 
-        <ul className="flex items-center gap-10 text-white font-bold text-[18px]">
+        <ul className="flex items-center gap-1 lg:gap-2 xl:gap-4 text-white font-bold text-[13px] lg:text-[15px] xl:text-[16px] shrink-0">
           {v.map((w) => {
             const currentFull = location.pathname + location.search;
             const isActive =
@@ -116,7 +116,7 @@ function Navbar() {
               <li
                 key={w.name}
                 onClick={() => t(w.path)}
-                className={`cursor-pointer hover:text-white hover:scale-105 active:scale-95 transition-all duration-150 tracking-wide font-semibold px-3 py-1 rounded-full ${
+                className={`cursor-pointer whitespace-nowrap shrink-0 hover:text-white hover:scale-105 active:scale-95 transition-all duration-150 tracking-wide font-semibold px-2 lg:px-2.5 xl:px-3 py-1 rounded-full ${
                   isActive ? "bg-white/20 text-white shadow-sm" : "text-white/95"
                 }`}
               >
@@ -124,9 +124,9 @@ function Navbar() {
               </li>
             );
           })}
-          <li>
+          <li className="shrink-0">
             {y ? (
-              <div className="flex items-center gap-3 bg-white/10 border border-white/20 rounded-full py-1 pl-3 pr-1.5">
+              <div className="flex items-center gap-2 bg-white/10 border border-white/20 rounded-full py-1 pl-3 pr-1.5 whitespace-nowrap">
                 <span className="text-white text-xs font-medium">
                   Hi, {y.given_name}
                 </span>
@@ -140,7 +140,7 @@ function Navbar() {
             ) : (
               <button
                 onClick={() => o(true)}
-                className="bg-white text-[#f25b23] font-bold rounded-full px-6 py-2.5 text-sm shadow-lg hover:bg-white/90 hover:scale-[1.03] transition-all duration-200"
+                className="bg-white text-[#f25b23] font-bold rounded-full px-4 lg:px-5 xl:px-6 py-2 text-sm shadow-lg hover:bg-white/90 hover:scale-[1.03] transition-all duration-200 whitespace-nowrap"
               >
                 Login
               </button>
