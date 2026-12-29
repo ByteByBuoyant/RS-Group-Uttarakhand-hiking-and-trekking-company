@@ -21,16 +21,36 @@ function TrekCard({ event: t, className }) {
                  border border-[#2b241d]/12 hover:border-[#f25b23]/30 active:border-[#f25b23]
                  transition-all duration-200 ${className}`}
     >
-      <div className="relative h-48 overflow-hidden group">
-        <img
-          src={t.image}
-          alt={t.title}
-          loading="lazy"
-          decoding="async"
-          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-        />
+      <div className="relative h-48 overflow-hidden group bg-[#123d7a]">
+        {t.image?.includes("madhyamaheshwar_cover") ? (
+          <>
+            <img
+              src={t.image}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 w-full h-full object-cover blur-md scale-110 opacity-90 pointer-events-none"
+            />
+            <img
+              src={t.image}
+              alt={t.title}
+              loading="lazy"
+              decoding="async"
+              className="relative w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
+            />
+          </>
+        ) : (
+          <img
+            src={t.image}
+            alt={t.title}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          />
+        )}
         {/* Soft gradient overlay on image */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#2b241d]/80 via-transparent to-transparent opacity-85" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#2b241d]/70 via-transparent to-transparent opacity-80 pointer-events-none" />
       </div>
 
       <div className="p-5 space-y-4">
