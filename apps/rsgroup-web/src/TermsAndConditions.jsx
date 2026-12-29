@@ -67,7 +67,21 @@ function TermsAndConditions() {
               {
                 <p>
                   {<span className="font-semibold text-[#2b241d]">Email:</span>}{" "}
-                  info@rsgrouputtarakhand.in
+                  <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=rsgroupntl@gmail.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#f25b23] transition-colors"
+                  >
+                    rsgroupntl@gmail.com
+                  </a>{" "}
+                  |{" "}
+                  <a
+                    href="mailto:info@rsgrouputtarakhand.in"
+                    className="hover:text-[#f25b23] transition-colors"
+                  >
+                    info@rsgrouputtarakhand.in
+                  </a>
                 </p>
               }
             </div>

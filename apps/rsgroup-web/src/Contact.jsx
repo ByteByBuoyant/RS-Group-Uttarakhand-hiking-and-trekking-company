@@ -160,7 +160,20 @@ function Contact() {
                           {
                             <div>
                               {<p className="font-semibold">Email</p>}
-                              {<p>info@rsgrouputtarakhand.in</p>}
+                              <a
+                                href="https://mail.google.com/mail/?view=cm&fs=1&to=rsgroupntl@gmail.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="block hover:text-[#f25b23] transition-colors break-all"
+                              >
+                                rsgroupntl@gmail.com
+                              </a>
+                              <a
+                                href="mailto:info@rsgrouputtarakhand.in"
+                                className="block hover:text-[#f25b23] transition-colors break-all"
+                              >
+                                info@rsgrouputtarakhand.in
+                              </a>
                             </div>
                           }
                         </div>

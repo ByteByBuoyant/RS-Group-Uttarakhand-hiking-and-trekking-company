@@ -50,7 +50,9 @@ function Footer() {
                     <MessageCircle className="w-5 h-5 text-[#f25b23]" />
                   </a>
                   <a
-                    href="mailto:info@rsgrouputtarakhand.in"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=rsgroupntl@gmail.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-2 rounded-full bg-[#efe5d5]/30 hover:bg-[#efe5d5]/50 border border-[#2b241d]/12 text-[#2b241d] transition"
                   >
                     <Mail className="w-5 h-5 text-[#f25b23]" />
