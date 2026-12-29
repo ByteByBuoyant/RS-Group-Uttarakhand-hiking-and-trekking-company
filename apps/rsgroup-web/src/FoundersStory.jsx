@@ -8,7 +8,7 @@ const ACHIEVEMENTS = [
     icon: Flag,
     stat: "15,000 km • 4 Months",
     title: "Indian & Asian Book of Records",
-    desc: "Sagar, Rishabh, and Pankaj cycled across all Indian states and 2 Union Territories, earning national and continental record recognition.",
+    desc: "Sagar, Rishabh, and Pankaj cycled across all Indian states and 2 Union Territories, earning national and Asian record recognition.",
   },
   {
     icon: Bike,
