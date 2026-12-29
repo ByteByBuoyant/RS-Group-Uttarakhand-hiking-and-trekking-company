@@ -1,7 +1,26 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import { Award, Bike, Flag, MapPin, ArrowRight } from "lucide-react";
+import { Bike, Flag, MapPin, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
+
+const RunningIcon = ({ className = "w-6 h-6" }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+    aria-hidden="true"
+  >
+    <circle cx="15" cy="4.5" r="1.8" />
+    <path d="M5 10.5l4-1.5 3.5 2 3-1.5 2.5 2" />
+    <path d="M12.5 11l-2 4.5-4.5 2" />
+    <path d="M10.5 15.5l4 1 1.5 4.5" />
+    <path d="M13 11.5l1.5 3.5" />
+  </svg>
+);
 
 const ACHIEVEMENTS = [
   {
@@ -17,7 +36,7 @@ const ACHIEVEMENTS = [
     desc: "Sagar, Rishabh, and Pankaj conquered rugged Himalayan passes on a 2,500 km endurance cycling journey to Ladakh.",
   },
   {
-    icon: Award,
+    icon: RunningIcon,
     stat: "315 km • 5 Days",
     title: "Kumaon Ultra Run & Run2Live",
     desc: "Rishabh and Sagar ran 315 km across Kumaon in 5 days, and together the three friends help lead Nainital's annual Run2Live marathon.",
