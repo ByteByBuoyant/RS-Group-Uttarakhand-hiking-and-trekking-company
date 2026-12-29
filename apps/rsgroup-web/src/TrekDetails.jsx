@@ -1525,7 +1525,7 @@ function TrekDetails() {
                   : found.slug === "adi-kailash-om-parvat-yatra"
                   ? "/adi_kailash_banner.jpg"
                   : found.slug === "panch-kedar-yatra"
-                  ? "/panch_kedar_banner.jpg"
+                  ? "/panch_kedar_banner_v2.jpg"
                   : found.slug === "ali-bedni-bugyal-trek"
                   ? "/ali_bedni_bugyal_card.jpg"
                   : found.banner_image?.startsWith("/")

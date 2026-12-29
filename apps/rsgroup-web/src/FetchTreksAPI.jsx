@@ -419,7 +419,7 @@ export const PANCH_KEDAR_TREK = {
   price: "14500.00",
   featured_image: "/panch_kedar_collage.jpg",
   image: "/panch_kedar_collage.jpg",
-  banner_image: "/panch_kedar_banner.jpg",
+  banner_image: "/panch_kedar_banner_v2.jpg",
   itinerary_pdf: "/panch_kedar_itinerary.pdf",
   url: "/treks/panch-kedar-yatra",
   short_description: "The Ultimate Holy Pilgrimage to All Five Sacred Shiva Temples in One Journey",

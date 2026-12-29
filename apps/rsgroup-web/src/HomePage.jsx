@@ -73,7 +73,7 @@ function HomePage() {
             : m.slug === "adi-kailash-om-parvat-yatra" || m.id === "adi-kailash"
             ? "/adi_kailash_banner.jpg"
             : m.slug === "panch-kedar-yatra" || m.id === "panch-kedar"
-            ? "/panch_kedar_banner.jpg"
+            ? "/panch_kedar_banner_v2.jpg"
             : m.slug === "ali-bedni-bugyal-trek" || m.id === "ali-bedni-bugyal"
             ? "/ali_bedni_bugyal_card.jpg"
             : m.banner_image

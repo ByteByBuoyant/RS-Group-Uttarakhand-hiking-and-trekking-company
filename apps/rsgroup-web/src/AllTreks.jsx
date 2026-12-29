@@ -126,7 +126,7 @@ function AllTreks() {
             : j.slug === "adi-kailash-om-parvat-yatra" || j.id === "adi-kailash"
             ? "/adi_kailash_banner.jpg"
             : j.slug === "panch-kedar-yatra" || j.id === "panch-kedar"
-            ? "/panch_kedar_banner.jpg"
+            ? "/panch_kedar_banner_v2.jpg"
             : j.slug === "ali-bedni-bugyal-trek" || j.id === "ali-bedni-bugyal"
             ? "/ali_bedni_bugyal_card.jpg"
             : j.banner_image
