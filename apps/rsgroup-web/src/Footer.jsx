@@ -210,10 +210,10 @@ function Footer() {
                     <li>
                       {
                         <a
-                          href="/privateTours"
+                          href="/customized-tours"
                           className="hover:text-[#f25b23] transition"
                         >
-                          Private Tours
+                          Customized Tours
                         </a>
                       }
                     </li>
@@ -268,6 +268,21 @@ function Footer() {
                           className="hover:text-[#f25b23] transition-colors duration-200"
                         >
                           +91 92593 76982
+                        </a>
+                      }
+                    </li>
+                  }
+                  {
+                    <li className="flex items-start gap-2">
+                      {<Mail className="w-4 h-4 text-[#f25b23] mt-1 shrink-0" />}
+                      {
+                        <a
+                          href="https://mail.google.com/mail/?view=cm&fs=1&to=rsgroupntl@gmail.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-[#f25b23] transition-colors duration-200 break-all"
+                        >
+                          rsgroupntl@gmail.com
                         </a>
                       }
                     </li>
