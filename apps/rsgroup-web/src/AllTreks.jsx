@@ -91,7 +91,7 @@ function AllTreks() {
             : j.slug === "rudranath-yatra-trek" || j.slug === "rudranath-yatra" || j.id === "rudranath"
             ? "/rudranath_card.jpg"
             : j.slug === "madhyamaheshwar-yatra-trek" || j.id === "madhyamaheshwar"
-            ? "/madhyamaheshwar_card.jpg"
+            ? "/madhyamaheshwar_cover.webp"
             : j.slug === "dhakuri-trek" || j.id === "dhakuri"
             ? "/dhakuri_card.jpg"
             : j.slug === "valley-of-flowers-trek" || j.slug === "valley-of-flowers" || j.id === "valley-of-flowers"

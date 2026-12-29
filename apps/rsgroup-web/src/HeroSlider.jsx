@@ -62,7 +62,7 @@ function HeroSlider() {
             name: "Summer Trek",
             slug: "summer",
             icon: "Sun",
-            image: "category_summer_monsoon.webp",
+            image: "category_summer.jpg",
             short_description: "Explore lush green meadows, border valleys & alpine passes.",
             isLocal: true,
           };

@@ -38,7 +38,7 @@ function HomePage() {
             : m.slug === "rudranath-yatra-trek" || m.slug === "rudranath-yatra" || m.id === "rudranath"
             ? "/rudranath_card.jpg"
             : m.slug === "madhyamaheshwar-yatra-trek" || m.id === "madhyamaheshwar"
-            ? "/madhyamaheshwar_card.jpg"
+            ? "/madhyamaheshwar_cover.webp"
             : m.slug === "dhakuri-trek" || m.id === "dhakuri"
             ? "/dhakuri_card.jpg"
             : m.slug === "valley-of-flowers-trek" || m.slug === "valley-of-flowers" || m.id === "valley-of-flowers"

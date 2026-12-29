@@ -817,7 +817,8 @@ const MADHYAMAHESHWAR_FAQS = [
 ];
 
 const MADHYAMAHESHWAR_GALLERY = [
-  "/madhyamaheshwar_card.jpg",
+  "/madhyamaheshwar_cover.webp",
+  "/madhyamaheshwar_gallery_3.jpg",
   "/madhyamaheshwar_banner.jpg",
   "/madhyamaheshwar_gallery_1.jpg",
   "/madhyamaheshwar_gallery_2.jpg",
@@ -1488,7 +1489,7 @@ function TrekDetails() {
                   : found.slug === "rudranath-yatra-trek" || found.slug === "rudranath-yatra"
                   ? "/rudranath_card.jpg"
                   : found.slug === "madhyamaheshwar-yatra-trek"
-                  ? "/madhyamaheshwar_card.jpg"
+                  ? "/madhyamaheshwar_cover.webp"
                   : found.slug === "dhakuri-trek"
                   ? "/dhakuri_card.jpg"
                   : found.slug === "valley-of-flowers-trek" || found.slug === "valley-of-flowers"

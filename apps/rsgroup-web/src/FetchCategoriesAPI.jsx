@@ -21,7 +21,7 @@ export const STATIC_CATEGORIES = [
     slug: "summer",
     sort_order: 2,
     status: true,
-    image: "category_summer_monsoon.webp",
+    image: "category_summer.jpg",
     short_description: "Explore lush green meadows, border valleys & alpine passes.",
     icon: "Sun",
     isLocal: true,
