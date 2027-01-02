@@ -1975,21 +1975,31 @@ function TrekDetails() {
                   {
                     <div className="flex items-center justify-between w-full">
                       {
-                        <span className="text-3xl sm:text-xl md:text-3xl font-display font-display font-semibold">
-                          ₹ {c.price}
-                          {
-                            <span className="font-large text-base">
-                              {" "}
-                              /Person
-                            </span>
-                          }
-                        </span>
+                        String(c.price).toLowerCase() === "customised" ||
+                        String(c.price).toLowerCase() === "customized" ? (
+                          <span className="text-3xl sm:text-xl md:text-3xl font-display font-semibold">
+                            Customised
+                          </span>
+                        ) : (
+                          <span className="text-3xl sm:text-xl md:text-3xl font-display font-semibold">
+                            ₹ {c.price}
+                            {
+                              <span className="font-large text-base">
+                                {" "}
+                                /Person
+                              </span>
+                            }
+                          </span>
+                        )
                       }
                     </div>
                   }
                   {
                     <p className="text-xs opacity-90 pt-1">
-                      (All Taxes Included)
+                      {String(c.price).toLowerCase() === "customised" ||
+                      String(c.price).toLowerCase() === "customized"
+                        ? "Contact us for custom pricing"
+                        : "(All Taxes Included)"}
                     </p>
                   }
                 </button>
